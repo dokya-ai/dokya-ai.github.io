@@ -37,7 +37,7 @@ class DopaPrivacyPolicyPage extends StatelessWidget {
                   ),
                   const SizedBox(height: 10),
                   const Text(
-                    'Effective date: November 6, 2026  ·  Last updated: November 6, 2026',
+                    'Effective date: November 29, 2026  ·  Last updated: November 29, 2026',
                     style: TextStyle(
                       color: Colors.grey,
                       fontStyle: FontStyle.italic,
@@ -47,7 +47,7 @@ class DopaPrivacyPolicyPage extends StatelessWidget {
                   _section(
                     '1. Controller and contact',
                     paragraphs: const [
-                      'App controller: Dokys Game\nApp name: Dopa\nPrivacy contact: dokysgame@gmail.com',
+                      'App controller: Dokya\nApp name: Dopa\nPrivacy contact: dokysgame@gmail.com',
                       'The controller is responsible for keeping this information up to date.',
                     ],
                   ),
@@ -66,6 +66,7 @@ class DopaPrivacyPolicyPage extends StatelessWidget {
                     bullets: const [
                       'Optional name or nickname: text entered by the user to personalize the experience. It is stored on the device and is not sent to the developer.',
                       'Available and selected apps: Android provides the names, icons, and package names of apps that can be launched. The list is shown so the user can choose which apps to protect. Dopa stores the selection, not a persistent copy of the entire inventory it queried.',
+                      'Reader apps: if the user configures external apps as readers, Dopa stores their package names locally and records how much time each spends in the foreground to calculate rewards. Dopa may also show a silent notification with the remaining time.',
                       'Protection data: when the accessibility service is enabled, it receives window-change events and the associated package name to identify the app in the foreground. Dopa uses this information to count time in selected apps, show a pause when the allowance runs out, and store daily usage of protected apps locally.',
                       'Blocking history: for selected apps, Dopa may store the date and time of a block, challenge results, and whether the user chose to return to the blocked app. This history supports Dopa’s progress screens.',
                       'Usage data for averages: if the user grants optional access to Android usage data, Dopa may query the foreground time of an app for recent full days to show averages. When the user confirms adding a protected app, its initial average may be stored on the device as a reference.',
@@ -77,7 +78,7 @@ class DopaPrivacyPolicyPage extends StatelessWidget {
                   _section(
                     '4. Permissions and accessibility service',
                     paragraphs: const [
-                      'The accessibility service is intended to detect changes in the foreground app and present Dopa’s pause. The implementation does not need to read text from other apps, inspect their visual elements, take screenshots, press controls, or perform gestures in them. The permission is enabled in Android Settings and can be disabled there.',
+                      'Android’s accessibility-service configuration grants Dopa the capability to retrieve content from interactive windows (canRetrieveWindowContent=true). Dopa currently uses window-change events and the associated package name to detect which app is in the foreground; its current implementation does not retrieve or read text from other apps or inspect their visual content, take screenshots, press controls, or perform gestures in them. The service is enabled in Android Settings and can be disabled there.',
                       'Usage-statistics access and notifications are separate permissions. Averages can be used without granting usage-statistics access, although they will not be available; notifications are not required to use protection.',
                     ],
                   ),
@@ -167,7 +168,7 @@ class DopaPrivacyPolicyPage extends StatelessWidget {
                   _section(
                     '11. Children’s privacy',
                     paragraphs: const [
-                      'Intended audience and minimum age: Dopa is intended for people over 16 years of age. Dopa does not ask users to enter identifying information to create an account. The Google Play listing and age rating should match this audience. If the app is directed to children or included in the Designed for Families program, this policy, the Data safety form, and advertising SDKs must meet Google Play’s additional requirements before publication.',
+                      'Intended audience and minimum age: Dopa is intended for people aged 18 years or older, including people who are exactly 18. Dopa does not ask users to enter identifying information to create an account. The Google Play target audience and age rating should match this audience. If the app is directed to children or included in the Designed for Families program, this policy, the Data safety form, and advertising SDKs must meet Google Play’s additional requirements before publication.',
                     ],
                   ),
                   _section(
