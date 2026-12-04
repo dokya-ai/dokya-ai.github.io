@@ -37,7 +37,7 @@ class DopaPrivacyPolicyPage extends StatelessWidget {
                   ),
                   const SizedBox(height: 10),
                   const Text(
-                    'Effective date: November 29, 2026  ·  Last updated: November 29, 2026',
+                    'Effective date: November 29, 2026  ·  Last updated: December 4, 2026',
                     style: TextStyle(
                       color: Colors.grey,
                       fontStyle: FontStyle.italic,
@@ -55,7 +55,7 @@ class DopaPrivacyPolicyPage extends StatelessWidget {
                     '2. Summary',
                     paragraphs: const [
                       'Dopa does not have user accounts or its own server to which it sends the name chosen by the user, selected apps, protection history, tasks, PDF files, or reading progress. This information is processed and stored on the device to provide the app’s features.',
-                      'The exception is advertising: when an ad is requested, Dopa integrates Google’s Google Mobile Ads SDK. That SDK may collect and send Google certain device, app-usage, and ad-interaction data to provide, measure, and protect the advertising service. Android backups enabled by the user may also apply, as explained below.',
+                      'The exceptions are Google Play services used to process or restore a Premium subscription, and Google’s Google Mobile Ads SDK when an ad is requested. These services may process purchase information or certain device, app-usage, and ad-interaction data to provide their services. Android backups enabled by the user may also apply, as explained below.',
                     ],
                   ),
                   _section(
@@ -72,6 +72,7 @@ class DopaPrivacyPolicyPage extends StatelessWidget {
                       'Usage data for averages: if the user grants optional access to Android usage data, Dopa may query the foreground time of an app for recent full days to show averages. When the user confirms adding a protected app, its initial average may be stored on the device as a reference.',
                       'Plan and progress: enabled games, number and difficulty of tasks, completed tasks, rewards, and time balance.',
                       'Reading library: imported PDF files are copied to the app’s private storage. Library details such as title, page count, current page, reading time, and related rewards are also stored. Dopa does not send these documents to the developer or Google Mobile Ads.',
+                      'Premium subscription: Google Play manages purchases and restores and returns the product and transaction status to Dopa to enable features. Dopa processes this status on the device and does not maintain an account or its own billing server.',
                       'App preferences and state: language, theme, settings, tutorial steps, and a local usage-day counter used to determine when banner ads may be requested.',
                     ],
                   ),
@@ -85,7 +86,7 @@ class DopaPrivacyPolicyPage extends StatelessWidget {
                   _section(
                     '5. Advertising and Google Mobile Ads',
                     paragraphs: const [
-                      'Dopa may show Google Mobile Ads banners on Android. Banners are requested only in locations enabled by the app and after the configured usage-day threshold. The version described in this policy does not use interstitial or rewarded ads.',
+                      'Dopa may show Google Mobile Ads banners on Android. Banners are requested only in locations enabled by the app, after the configured usage-day threshold, when there is no active Premium subscription, and when the applicable consent status allows ad requests. The version described in this policy does not use interstitial or rewarded ads. Settings provides privacy options when UMP indicates they are required.',
                       'When ads are loaded or displayed, Google’s SDK may automatically collect and share with Google data such as:',
                     ],
                     bullets: const [
@@ -138,6 +139,7 @@ class DopaPrivacyPolicyPage extends StatelessWidget {
                       'Store the PDF library and reading progress on the device.',
                       'Remember preferences and setup state.',
                       'Show ads, measure their performance, and prevent advertising fraud through Google Mobile Ads, where applicable.',
+                      'Process purchases and restores of the Premium subscription through Google Play Billing.',
                     ],
                   ),
                   _body(
@@ -146,7 +148,7 @@ class DopaPrivacyPolicyPage extends StatelessWidget {
                   _section(
                     '8. Sharing and recipients',
                     paragraphs: const [
-                      'Dopa’s code does not include a developer-operated server or an app-owned analytics or synchronization system that receives the local data described in Section 3. Third-party communication is limited to Google services required for ads and Android backups that may occur according to device settings. Google processes advertising SDK information under its own terms and policies.',
+                      'Dopa’s code does not include a developer-operated server or an app-owned analytics or synchronization system that receives the local data described in Section 3. Third-party communication includes Google Play Billing to process or restore subscriptions, Google Mobile Ads for ads allowed by the app and applicable consent settings, and Android backups that may occur according to device settings. Google processes information for these services under its own terms and policies.',
                       'Dopa does not sell local protection data, PDF documents, or personal reading history. It does not share them with advertisers through its own server.',
                     ],
                   ),
@@ -154,7 +156,7 @@ class DopaPrivacyPolicyPage extends StatelessWidget {
                     '9. Retention and deletion',
                     paragraphs: const [
                       'Local data remains on the device while the user keeps the app and does not delete it. There is no automatic expiration date for local history. Ads and data processed by Google are retained under Google’s policies and controls, not Dopa’s local storage mechanisms.',
-                      'To erase Dopa’s local information, users can select Settings > Delete my data in the app. This removes the library and its PDF copies, task plan and progress, optional name, selected apps, usage and blocking histories, and time settings. The accessibility-service permission and other permissions managed by Android are not revoked automatically; they are managed in the device settings.',
+                      'To erase Dopa’s local information, users can select Settings > Delete my data in the app. This removes the library and its PDF copies, task plan and progress, optional name, apps selected for protection or as readers, usage and blocking histories, and time settings. It does not cancel a subscription or delete purchase records held by Google Play; subscriptions are managed through Google Play. The accessibility-service permission and other permissions managed by Android are not revoked automatically; they are managed in device settings.',
                       'Deleting data within Dopa does not erase information already processed by Google Mobile Ads or backups Android created before deletion. Users should use the Google and Android controls linked in this policy to manage that information. Uninstalling the app also does not guarantee immediate deletion of backups managed by Android or advertising data managed by Google.',
                       'Dopa does not offer account creation. Therefore, it does not maintain developer-server accounts that need to be deleted.',
                     ],
