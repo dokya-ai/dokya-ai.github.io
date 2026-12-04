@@ -465,7 +465,7 @@ return $.aM.aL().ColorFilter.MakeMatrix(A.az6(r))
 case 2:return $.aM.aL().ColorFilter.MakeLinearToSRGBGamma()
 case 3:return $.aM.aL().ColorFilter.MakeSRGBToLinearGamma()}},
 az6(a){var s,r=new Float32Array(20)
-for(s=0;s<20;++s)if(B.c.q(B.Et,s))r[s]=a[s]/255
+for(s=0;s<20;++s)if(B.c.q(B.Eu,s))r[s]=a[s]/255
 else r[s]=a[s]
 return r},
 as4(a,b,c){var s=new v.G.window.flutterCanvasKit.Font(c),r=A.hO(A.c([0],t.t))
@@ -919,7 +919,7 @@ break
 case 1:return A.O(q,r)}})
 return A.P($async$ald,r)},
 aI9(a){var s,r,q,p,o,n,m
-A:for(s=a.length,r=0;r<6;++r){q=B.Ev[r]
+A:for(s=a.length,r=0;r<6;++r){q=B.Ew[r]
 p=q.c
 o=p.length
 if(s<o)continue A
@@ -1735,11 +1735,11 @@ ao_(a){var s=!1
 if($.aF().gbL()===B.a5||$.aF().gbL()===B.aS)if(a!=null)s=a===".SF Pro Text"||a===".SF Pro Display"||a===".SF UI Text"||a===".SF UI Display"
 return s},
 atX(){if(A.av2())return B.mv
-if($.aF().gbL()===B.a5||$.aF().gbL()===B.aS)return B.EY
+if($.aF().gbL()===B.a5||$.aF().gbL()===B.aS)return B.EZ
 throw A.e(A.a3("Should only be called on Mac or iOS."))},
 aHd(){if(A.av2())return B.mv
 if($.aF().gbL()===B.a5||$.aF().gbL()===B.aS)return A.atX()
-return B.EV},
+return B.EW},
 auI(a,b){var s,r,q,p,o=new A.cp("")
 A.aur(a,o)
 if(!A.ao0(a)&&!A.ao_(a)){s=b==null
@@ -8227,7 +8227,7 @@ _.d=_.c=0
 _.$ti=c},
 fA(a,b,c){var s,r,q=null,p=t.F,o=A.c([A.ea(a,q,B.xY,q),B.jX],p)
 for(s=c.length,r=0;r<s;++r)B.c.P(o,A.c([new A.cw(B.dr,A.ea(c[r],q,B.bP,q),q),B.jX],p))
-for(s=b.length,r=0;r<s;++r)o.push(new A.cw(B.lS,A.amU(A.c([B.RA,new A.GC(1,B.m9,A.ea(b[r],q,B.bP,q),q)],p),B.aB,B.ai,B.aJ,0),q))
+for(s=b.length,r=0;r<s;++r)o.push(new A.cw(B.lS,A.amU(A.c([B.RB,new A.GC(1,B.m9,A.ea(b[r],q,B.bP,q),q)],p),B.aB,B.ai,B.aJ,0),q))
 return new A.cw(B.Cf,A.hA(o,B.aB,B.ai,B.aJ),q)},
 q4:function q4(a,b){this.c=a
 this.a=b},
@@ -11392,7 +11392,7 @@ break
 case 4:s=l.a
 s===$&&A.a()
 s=A.bg(s,200)
-r=A.bg(A.Yy(l,B.mw,B.F_),24)
+r=A.bg(A.Yy(l,B.mw,B.F0),24)
 q=A.bg(A.Yy(l,B.mw,B.FE),32)
 p=A.bg(l.a,10)
 o=A.bg(l.a,12)
@@ -11403,8 +11403,8 @@ break
 case 5:s=l.a
 s===$&&A.a()
 s=A.bg(A.wX(s+240),40)
-r=A.bg(A.Yy(l,B.my,B.Gk),24)
-q=A.bg(A.Yy(l,B.my,B.Gl),32)
+r=A.bg(A.Yy(l,B.my,B.Gg),24)
+q=A.bg(A.Yy(l,B.my,B.Gh),32)
 p=A.bg(l.a+15,8)
 o=A.bg(l.a+15,12)
 l.d===$&&A.a()
@@ -20128,7 +20128,7 @@ if(a.as!==q)return q?-1:1
 return 0},
 aAj(a,b){var s=A.a5(b).h("ac<1,d1>")
 s=A.a_(new A.ac(b,new A.YI(),s),s.h("aw.E"))
-return A.azJ(!0,s,a,B.FY,!0,B.BR,null)},
+return A.azJ(!0,s,a,B.FX,!0,B.BR,null)},
 am7(a){var s
 try{a.dq()}catch(s){a.IT()}a.w=B.Tg
 try{a.aY(A.aIn())}catch(s){}},
@@ -20648,7 +20648,7 @@ _.as=!0
 _.at=!1
 _.$ti=d},
 amp(a,b){var s
-if(a.i(0,b))return new A.EZ(B.FU)
+if(a.i(0,b))return new A.EZ(B.FT)
 s=A.c([],t.fJ)
 A.cc()
 a.mx(new A.a0x(b,A.aq(t.u),s))
@@ -20999,7 +20999,7 @@ t.Dn.a(a)
 s=J.b_(a)
 r=s.j(a,0)
 r.toString
-switch(B.EE[A.fp(r)].a){case 0:s=s.fY(a,1)
+switch(B.EF[A.fp(r)].a){case 0:s=s.fY(a,1)
 r=s[0]
 r.toString
 A.fp(r)
@@ -24137,7 +24137,7 @@ a_T(a){var s=a/100
 return(s<=0.0031308?s*12.92:1.055*Math.pow(s,0.4166666666666667)-0.055)*255},
 ami(a){var s=Math.pow(Math.abs(a),0.42)
 return A.nI(a)*400*s/(s+27.13)},
-amj(a){var s=A.amA(a,B.Gj),r=A.ami(s[0]),q=A.ami(s[1]),p=A.ami(s[2])
+amj(a){var s=A.amA(a,B.Gf),r=A.ami(s[0]),q=A.ami(s[1]),p=A.ami(s[2])
 return Math.atan2((r+q-2*p)/9,(11*r+-12*q+p)/11)},
 aB_(a,b){var s,r,q,p,o,n=B.j.be(b,4)<=1?0:100,m=(b&1)===0?0:100
 if(b<4){s=(a-n*0.7152-m*0.0722)/0.2126
@@ -24172,7 +24172,7 @@ if(q!==p){if(q<p){o=B.d.i3(A.a_T(q)-0.5)
 n=B.d.iH(A.a_T(a[r])-0.5)}else{o=B.d.iH(A.a_T(q)-0.5)
 n=B.d.i3(A.a_T(a[r])-0.5)}for(m=0;m<8;++m)if(Math.abs(n-o)<=1)break
 else{l=B.d.i3((o+n)/2)
-k=B.Gu[l]
+k=B.Gt[l]
 q=c[r]
 j=(k-q)/(a[r]-q)
 q=c[0]
@@ -24214,7 +24214,7 @@ if(p!==0)return p
 return A.apO(A.aAX(q,r))},
 apP(a,b,c){return((a&255)<<16|(b&255)<<8|c&255|4278190080)>>>0},
 apO(a){return A.apP(A.Xj(a[0]),A.Xj(a[1]),A.Xj(a[2]))},
-uZ(a){return A.amA(A.c([A.uY(B.j.ek(a,16)&255),A.uY(B.j.ek(a,8)&255),A.uY(a&255)],t.n),B.EH)},
+uZ(a){return A.amA(A.c([A.uY(B.j.ek(a,16)&255),A.uY(B.j.ek(a,8)&255),A.uY(a&255)],t.n),B.EI)},
 mU(a){return 100*A.azl((a+16)/116)},
 apQ(a){return A.mT(a/100)*116-16},
 uY(a){var s=a/255
@@ -25116,7 +25116,7 @@ rq(){var s=this.as
 s===$&&A.a()
 return s},
 rr(a,b,c,d){var s,r,q,p
-if(a<0||b<0)return B.FV
+if(a<0||b<0)return B.FU
 s=this.a
 s===$&&A.a()
 s=s.a
@@ -25917,7 +25917,7 @@ a7t(a,b,c){var s,r,q,p,o,n,m,l=this.a0T(c.c)
 for(s=l.length,r=A.a5(a).h("b2<1>"),q=r.h("k.E"),p=0;p<s;++p){o=A.a_(new A.b2(a,new A.ZD(l[p],b),r),q)
 if(o.length!==0)return B.c.gR(this.J2(o,b))}n=this.J2(a,b)
 if(n.length===1)return B.c.gR(n)
-for(p=0;p<7;++p){m=A.aAC(n,new A.ZE(B.F5[p]))
+for(p=0;p<7;++p){m=A.aAC(n,new A.ZE(B.F6[p]))
 if(m!=null)return m}return B.c.gR(n)},
 a0T(a){var s,r,q
 if(B.fs.ac(0,a)){s=B.fs.j(0,a)
@@ -27393,7 +27393,7 @@ if(c.b){q=t.f
 b=q.a(J.bp(q.a(B.b9.ep(a4)),"data"))
 a=A.cq(J.bp(b,"message"))
 if(a!=null&&a.length!==0){a0=A.ams(b,"assertiveness")
-c.a.O9(a,B.EW[a0==null?0:a0])}}a1.dU(a5,B.b9.bg(!0))
+c.a.O9(a,B.EX[a0==null?0:a0])}}a1.dU(a5,B.b9.bg(!0))
 return
 case"flutter/navigation":q=a1.gc2().b
 p=t.e8
@@ -28948,7 +28948,7 @@ i(a,b){if(b==null)return!1
 if(!(b instanceof A.n1))return!1
 return b.d===this.d&&b.b==this.b&&A.hw(b.c,this.c)},
 gu(a){var s=this,r=s.c
-return A.J(s.d,s.a,s.b,A.bt(r==null?B.FO:r),B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a)},
+return A.J(s.d,s.a,s.b,A.bt(r==null?B.FN:r),B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a)},
 $ih7:1}
 A.jx.prototype={
 Y4(a,b,c,d){var s=this,r=A.azo(a,s,"BackendImage",new A.YZ(),new A.Z_(),t.ay,t.u2)
@@ -31133,7 +31133,7 @@ a0K(){var s=this,r=s.r
 if(r==null){r=s.r=new A.Ei(s.c)
 r.d=new A.Zm(s)}return r},
 Ex(a){var s,r,q,p,o,n,m=this
-if(B.c.q(B.Gr,a.type)){s=m.a0K()
+if(B.c.q(B.Gq,a.type)){s=m.a0K()
 s.toString
 r=m.c.$0()
 q=r.b
@@ -31146,7 +31146,7 @@ if(m.f!==B.md){m.f=B.md
 m.KK()}}return m.d.a.U4(a)},
 KK(){var s,r
 for(s=this.w,r=0;r<s.length;++r)s[r].$1(this.f)},
-U3(a){if(B.c.q(B.FJ,a))return this.f===B.fa
+U3(a){if(B.c.q(B.FI,a))return this.f===B.fa
 return!1}}
 A.Zn.prototype={
 $0(){return new A.it(Date.now(),0,!1)},
@@ -32856,7 +32856,7 @@ o=A.fp(r.j(s,"textAlignIndex"))
 n=A.fp(r.j(s,"textDirectionIndex"))
 m=A.tJ(r.j(s,"fontWeightIndex"))
 l=m!=null?A.auS(m):"normal"
-p=new A.ab6(new A.YD(A.a0P(s,"fontSize"),l,A.cq(r.j(s,"fontFamily")),B.ET[o],B.iU[n],A.a0P(s,"letterSpacing"),A.a0P(s,"wordSpacing"),A.a0P(s,"lineHeight")))
+p=new A.ab6(new A.YD(A.a0P(s,"fontSize"),l,A.cq(r.j(s,"fontFamily")),B.EU[o],B.iU[n],A.a0P(s,"letterSpacing"),A.a0P(s,"wordSpacing"),A.a0P(s,"lineHeight")))
 break
 case"TextInput.clearClient":p=B.zS
 break
@@ -38127,7 +38127,7 @@ if(o>0)return s
 return null}}
 A.ad1.prototype={
 E(a,b){this.Il(0,b,0,b.length,!1)},
-b1(a){this.Il(0,B.FN,0,0,!0)}}
+b1(a){this.Il(0,B.FM,0,0,!0)}}
 A.ajp.prototype={
 Il(a,b,c,d,e){var s=this.b.PH(b,c,d,e)
 if(s!=null)this.a.iC(s,0,s.length,e)
@@ -41421,7 +41421,7 @@ if(r.$2(a,j)>0){s[b]=j
 b=o}}s[b]=a}}
 A.q4.prototype={
 J(a){var s=this,r=null
-return A.a7q(A.alG(B.z,0,B.iN,B.Rz),B.hI,new A.yG(A.a9W(A.jn(new A.fy(B.kC,A.hA(A.c([B.RF,B.jW,B.RH,B.BU,A.fA("1. Controller and contact",B.aC,B.F3),A.fA("2. Summary",B.aC,B.Ge),A.fA("3. Data Dopa processes on the device",B.Gd,B.F2),A.fA("4. Permissions and accessibility service",B.aC,B.Fn),A.fA("5. Advertising and Google Mobile Ads",B.G3,B.Gc),new A.cw(B.dr,A.ea("Google says data collected by the Google Mobile Ads SDK is encrypted in transit. Google and relevant advertising providers may use data under applicable ad settings, privacy and consent choices, and their own policies to serve ads, measure performance, prevent fraud, and maintain the service. Dopa does not send Google Mobile Ads the optional name, protected-app list, protected usage history, PDFs, or reading progress as app-provided data; however, the SDK may record general interactions with Dopa and with ads.",r,B.bP,r),r),s.tE("Google Privacy Policy","https://policies.google.com/privacy"),s.tE("How Google uses information from sites or apps that use its services","https://policies.google.com/technologies/partner-sites"),s.tE("Google Mobile Ads data disclosure for Google Play","https://developers.google.com/admob/android/privacy/play-data-disclosure"),new A.cw(B.dr,A.ea("Ad and identifier options may also depend on Android privacy controls and consent settings applicable in the user\u2019s country. Google Play\u2019s Data safety section should describe the actual SDK and version and be updated if its configuration changes.",r,B.bP,r),r),A.fA("6. Android backups",B.aC,B.FC),s.tE("Android Auto Backup: included data and backup controls","https://developer.android.com/identity/data/autobackup"),new A.cw(B.dr,A.ea("Users can review or disable backups in Android backup settings. This system backup is separate from the transmission Google Mobile Ads performs to provide advertising.",r,B.bP,r),r),A.fA("7. Purposes and permissions",B.FG,B.Gp),new A.cw(B.dr,A.ea("Affirmative consent and Android permissions are requested to enable features that require the accessibility service or usage-statistics access. Users may decline optional permissions and continue using features that do not depend on them.",r,B.bP,r),r),A.fA("8. Sharing and recipients",B.aC,B.G_),A.fA("9. Retention and deletion",B.aC,B.F7),A.fA("10. Security",B.aC,B.G7),A.fA("11. Children\u2019s privacy",B.aC,B.EJ),A.fA("12. Rights and controls",B.aC,B.Fa),A.fA("13. Changes to this policy",B.aC,B.Fm),A.fA("14. Contact",B.aC,B.FF),B.Ne],t.F),B.aB,B.ai,B.aJ),r),r,r),B.Cp),r))},
+return A.a7q(A.alG(B.z,0,B.iN,B.RA),B.hI,new A.yG(A.a9W(A.jn(new A.fy(B.kC,A.hA(A.c([B.RG,B.jW,B.Rz,B.BU,A.fA("1. Controller and contact",B.aC,B.F4),A.fA("2. Summary",B.aC,B.Gi),A.fA("3. Data Dopa processes on the device",B.Gm,B.F3),A.fA("4. Permissions and accessibility service",B.aC,B.Fn),A.fA("5. Advertising and Google Mobile Ads",B.G1,B.E8),new A.cw(B.dr,A.ea("Google says data collected by the Google Mobile Ads SDK is encrypted in transit. Google and relevant advertising providers may use data under applicable ad settings, privacy and consent choices, and their own policies to serve ads, measure performance, prevent fraud, and maintain the service. Dopa does not send Google Mobile Ads the optional name, protected-app list, protected usage history, PDFs, or reading progress as app-provided data; however, the SDK may record general interactions with Dopa and with ads.",r,B.bP,r),r),s.tE("Google Privacy Policy","https://policies.google.com/privacy"),s.tE("How Google uses information from sites or apps that use its services","https://policies.google.com/technologies/partner-sites"),s.tE("Google Mobile Ads data disclosure for Google Play","https://developers.google.com/admob/android/privacy/play-data-disclosure"),new A.cw(B.dr,A.ea("Ad and identifier options may also depend on Android privacy controls and consent settings applicable in the user\u2019s country. Google Play\u2019s Data safety section should describe the actual SDK and version and be updated if its configuration changes.",r,B.bP,r),r),A.fA("6. Android backups",B.aC,B.FC),s.tE("Android Auto Backup: included data and backup controls","https://developer.android.com/identity/data/autobackup"),new A.cw(B.dr,A.ea("Users can review or disable backups in Android backup settings. This system backup is separate from the transmission Google Mobile Ads performs to provide advertising.",r,B.bP,r),r),A.fA("7. Purposes and permissions",B.Gl,B.Go),new A.cw(B.dr,A.ea("Affirmative consent and Android permissions are requested to enable features that require the accessibility service or usage-statistics access. Users may decline optional permissions and continue using features that do not depend on them.",r,B.bP,r),r),A.fA("8. Sharing and recipients",B.aC,B.Gv),A.fA("9. Retention and deletion",B.aC,B.Ga),A.fA("10. Security",B.aC,B.G5),A.fA("11. Children\u2019s privacy",B.aC,B.EK),A.fA("12. Rights and controls",B.aC,B.Fa),A.fA("13. Changes to this policy",B.aC,B.Fm),A.fA("14. Contact",B.aC,B.FF),B.Ne],t.F),B.aB,B.ai,B.aJ),r),r,r),B.Cp),r))},
 tE(a,b){var s=null
 return new A.cw(B.lS,A.aqQ(!1,!0,A.ea(a,s,B.P7,s),s,!0,s,s,s,s,s,s,new A.Yl(this,b),s,s,s),s)}}
 A.Yl.prototype={
@@ -41429,11 +41429,11 @@ $0(){return this.a.c.$1(this.b)},
 $S:0}
 A.qX.prototype={
 J(a){var s=this
-return A.a7q(A.alG(B.z,0,B.iN,B.RI),B.hI,A.a9W(A.jn(new A.fy(B.kC,A.hA(A.c([B.Ry,B.jW,B.RC,B.BV,s.ln("1. Introduction","Welcome to ShadowGPT. We are committed to protecting your personal information and your right to privacy. This Privacy Policy explains how we collect, use, and handle information when you use our mobile application, which provides camouflaged messaging interfaces and private communication features."),s.ln("2. Core Functionality & Local Processing (Crucial Disclaimer)","ShadowGPT operates under a strict privacy-first model:\n\n\u2022 100% Local Processing: All automated responses, scripts, and camouflage features are generated locally on your device. We do not use cloud AI servers, and we do not transmit your messages over the internet to generate responses.\n\n\u2022 No Cloud Storage: Your private chats and intercepted notifications are stored exclusively in a secure, local database on your device. We do not have access to your private conversations, and they never leave your phone."),s.ln("3. Permissions We Request","To provide our core features, the app requires specific permissions:\n\n\u2022 Notification Access (NotificationListenerService): This is the core permission required for the app to function. We use this permission strictly to intercept incoming messages (from apps like WhatsApp) so they can be camouflaged and displayed within ShadowGPT. The data read from these notifications is processed and stored entirely offline on your device. We do not collect, share, or transmit this data to any external servers.\n\n\u2022 Advertising ID Permission: Required for Android 13+ devices to serve personalized or non-personalized ads (for non-Pro users)."),s.ln("4. Information Handled by Third-Party Services","While your chats remain completely offline, the app requires an internet connection solely to operate the following approved third-party services:\n\n\u2022 Google AdMob: To display advertisements. AdMob may collect your device's Advertising ID and anonymous usage data.\n\n\u2022 RevenueCat & Google Play Billing: To securely manage in-app purchases and 'Pro' subscriptions. We do not collect or store your credit card information."),s.ln("5. Data Security & Retention","Because your chat data is stored locally via SQLite database on your device, the security of your chats depends directly on your device's security settings (such as screen locks or biometrics). You can delete your chat history at any time from within the app, which permanently erases the data from your device's local storage."),s.ln("6. Children's Privacy","Our services do not address anyone under the age of 13. We do not knowingly collect personally identifiable information from children."),s.ln("7. Contact Us","If you have any questions about this Privacy Policy or how your data is handled locally, please contact us at: dokysgame@gmail.com"),B.Ng],t.F),B.aB,B.ai,B.aJ),null),null,null),B.Cs))},
+return A.a7q(A.alG(B.z,0,B.iN,B.RI),B.hI,A.a9W(A.jn(new A.fy(B.kC,A.hA(A.c([B.Ry,B.jW,B.RD,B.BV,s.ln("1. Introduction","Welcome to ShadowGPT. We are committed to protecting your personal information and your right to privacy. This Privacy Policy explains how we collect, use, and handle information when you use our mobile application, which provides camouflaged messaging interfaces and private communication features."),s.ln("2. Core Functionality & Local Processing (Crucial Disclaimer)","ShadowGPT operates under a strict privacy-first model:\n\n\u2022 100% Local Processing: All automated responses, scripts, and camouflage features are generated locally on your device. We do not use cloud AI servers, and we do not transmit your messages over the internet to generate responses.\n\n\u2022 No Cloud Storage: Your private chats and intercepted notifications are stored exclusively in a secure, local database on your device. We do not have access to your private conversations, and they never leave your phone."),s.ln("3. Permissions We Request","To provide our core features, the app requires specific permissions:\n\n\u2022 Notification Access (NotificationListenerService): This is the core permission required for the app to function. We use this permission strictly to intercept incoming messages (from apps like WhatsApp) so they can be camouflaged and displayed within ShadowGPT. The data read from these notifications is processed and stored entirely offline on your device. We do not collect, share, or transmit this data to any external servers.\n\n\u2022 Advertising ID Permission: Required for Android 13+ devices to serve personalized or non-personalized ads (for non-Pro users)."),s.ln("4. Information Handled by Third-Party Services","While your chats remain completely offline, the app requires an internet connection solely to operate the following approved third-party services:\n\n\u2022 Google AdMob: To display advertisements. AdMob may collect your device's Advertising ID and anonymous usage data.\n\n\u2022 RevenueCat & Google Play Billing: To securely manage in-app purchases and 'Pro' subscriptions. We do not collect or store your credit card information."),s.ln("5. Data Security & Retention","Because your chat data is stored locally via SQLite database on your device, the security of your chats depends directly on your device's security settings (such as screen locks or biometrics). You can delete your chat history at any time from within the app, which permanently erases the data from your device's local storage."),s.ln("6. Children's Privacy","Our services do not address anyone under the age of 13. We do not knowingly collect personally identifiable information from children."),s.ln("7. Contact Us","If you have any questions about this Privacy Policy or how your data is handled locally, please contact us at: dokysgame@gmail.com"),B.Ng],t.F),B.aB,B.ai,B.aJ),null),null,null),B.Cs))},
 ln(a,b){var s=null
 return new A.cw(B.Cg,A.hA(A.c([A.ea(a,s,B.xY,s),B.jX,A.ea(b,s,B.bP,s)],t.F),B.aB,B.ai,B.aJ),s)}}
 A.ro.prototype={
-J(a){return new A.Eo("ShadowGPT","AI-assisted messaging with top-tier encryption and a minimalist dark interface.","assets/apps/shadow_gpt/icon.png",B.EG,B.rG,"https://play.google.com/store/apps/details?id=com.dokya.shadowgpt",new A.a9O(a),null)}}
+J(a){return new A.Eo("ShadowGPT","AI-assisted messaging with top-tier encryption and a minimalist dark interface.","assets/apps/shadow_gpt/icon.png",B.EH,B.rG,"https://play.google.com/store/apps/details?id=com.dokya.shadowgpt",new A.a9O(a),null)}}
 A.a9O.prototype={
 $0(){A.arB(this.a,"/shadow-gpt/privacy",t.X)},
 $S:0}
@@ -41443,7 +41443,7 @@ $.aS()
 s=A.alG(B.z,0,p,p)
 r=this.Zd()
 q=A.lC(a).OX(A.bO([B.aq,B.aU],t.Au))
-r=A.c([r,B.Nh,B.RD,B.ef,A.asg(q,A.rr(new A.HK(new A.aa5(new A.VM(this),2,!0,!0,!0,p),B.Cr,B.aO,!1,p,p,B.z4,!1,p,p,2,B.al,p,p,B.af,B.au,p),500,p))],t.F)
+r=A.c([r,B.Nh,B.RE,B.ef,A.asg(q,A.rr(new A.HK(new A.aa5(new A.VM(this),2,!0,!0,!0,p),B.Cr,B.aO,!1,p,p,B.z4,!1,p,p,2,B.al,p,p,B.af,B.au,p),500,p))],t.F)
 r.push(new A.cw(B.Ci,A.an8(B.Rv,this.z,p),p))
 r.push(B.ef)
 return A.a7q(s,B.hI,A.a9W(A.hA(r,B.aH,B.ai,B.aJ),p))},
@@ -41489,11 +41489,11 @@ return B.ha.wo(s,a,"_blank")},
 $S:74}
 A.qk.prototype={
 J(a){var s=null,r=t.F
-return A.a7q(s,s,A.a9W(A.hA(A.c([this.Ze(),new A.cw(B.Co,A.hA(A.c([B.RE,B.Nf,new A.LT(20,20,A.c([this.Hy(a,B.rG,"IA conversacional con interfaz ultra-minimalista optimizada para entornos oscuros.",B.Df,new A.a01(a),"ShadowGPT"),this.Hy(a,B.ft,"Integraci\xf3n de LLMs en RStudio para automatizaci\xf3n de scripts en R y Stata.",B.Db,new A.a02(),"RStudio AI Connector")],r),s)],r),B.aH,B.ai,B.aJ),s),A.kR(s,B.RG,B.y,s,s,s,s,s,s,B.Cu,s,s,s)],r),B.aH,B.ai,B.aJ),s))},
+return A.a7q(s,s,A.a9W(A.hA(A.c([this.Ze(),new A.cw(B.Co,A.hA(A.c([B.RF,B.Nf,new A.LT(20,20,A.c([this.Hy(a,B.rG,"IA conversacional con interfaz ultra-minimalista optimizada para entornos oscuros.",B.Df,new A.a01(a),"ShadowGPT"),this.Hy(a,B.ft,"Integraci\xf3n de LLMs en RStudio para automatizaci\xf3n de scripts en R y Stata.",B.Db,new A.a02(),"RStudio AI Connector")],r),s)],r),B.aH,B.ai,B.aJ),s),A.kR(s,B.RH,B.y,s,s,s,s,s,s,B.Cu,s,s,s)],r),B.aH,B.ai,B.aJ),s))},
 Ze(){var s=null,r=A.c([A.aP(13,B.c8.D()>>>16&255,B.c8.D()>>>8&255,B.c8.D()&255),B.z],t.t_),q=t.F
 return A.kR(s,A.hA(A.c([B.Ah,B.ef,B.RJ,B.Rw,B.xz,A.amU(A.c([A.a0d(s,s,B.Dn,s,s,new A.a0_(this),s,s,s),B.Nd,A.a0d(s,s,B.Dp,s,s,new A.a00(this),s,s,s)],q),B.aH,B.j9,B.aJ,0)],q),B.aH,B.j9,B.aJ),B.y,s,s,new A.dX(s,s,s,s,s,new A.lw(B.a2,0.8,B.h3,s,0,r,s,s),B.b8),s,600,s,s,s,s,1/0)},
 Hy(a,b,c,d,e,f){var s=null,r=A.pB(15),q=new A.bF(A.aP(B.d.ar(76.5),b.D()>>>16&255,b.D()>>>8&255,b.D()&255),1,B.C,-1)
-return A.kR(s,A.hA(A.c([A.amm(d,b,s,40),B.xy,A.ea(f,s,B.PS,s),B.jW,A.ea(c,s,B.Qz,s),B.ef,new A.vD(!1,e,s,s,s,A.aqi(s,s,A.aP(B.d.ar(25.5),b.D()>>>16&255,b.D()>>>8&255,b.D()&255),s,s,s,0,s,s,b,s,s,s,s,s,new A.bF(A.aP(B.d.ar(127.5),b.D()>>>16&255,b.D()>>>8&255,b.D()&255),1,B.C,-1),s,s,s,s),s,s,!1,s,!0,s,B.RB,s)],t.F),B.aB,B.ai,B.aJ),B.y,s,s,new A.dX(B.AZ,s,new A.da(q,q,q,q),r,s,s,B.b8),s,s,s,B.Cq,s,s,350)}}
+return A.kR(s,A.hA(A.c([A.amm(d,b,s,40),B.xy,A.ea(f,s,B.PS,s),B.jW,A.ea(c,s,B.Qz,s),B.ef,new A.vD(!1,e,s,s,s,A.aqi(s,s,A.aP(B.d.ar(25.5),b.D()>>>16&255,b.D()>>>8&255,b.D()&255),s,s,s,0,s,s,b,s,s,s,s,s,new A.bF(A.aP(B.d.ar(127.5),b.D()>>>16&255,b.D()>>>8&255,b.D()&255),1,B.C,-1),s,s,s,s),s,s,!1,s,!0,s,B.RC,s)],t.F),B.aB,B.ai,B.aJ),B.y,s,s,new A.dX(B.AZ,s,new A.da(q,q,q,q),r,s,s,B.b8),s,s,s,B.Cq,s,s,350)}}
 A.a01.prototype={
 $0(){return A.arB(this.a,"/shadow-gpt",t.X)},
 $S:0}
@@ -45606,7 +45606,7 @@ r=n.r
 n=n.cx
 q=p.ga4t()
 p.a.toString
-return new A.A2(o,o,o,new A.aga(),o,o,o,o,o,o,m,o,o,r,B.FZ,p.ga4A(),n,o,B.PO,s,o,q,o,o,B.iS,!1,!1,o,o,o,new A.nk(p,t.bT))},
+return new A.A2(o,o,o,new A.aga(),o,o,o,o,o,o,m,o,o,r,B.FY,p.ga4A(),n,o,B.PO,s,o,q,o,o,B.iS,!1,!1,o,o,o,new A.nk(p,t.bT))},
 J(a){var s,r=this.Zn(a)
 this.a.toString
 s=this.d
@@ -48053,7 +48053,7 @@ r.f=s.d},
 $S:0}
 A.HR.prototype={
 J(a){var s=this.c.S(0,new A.j(0,40.95))
-return A.as2(A.Fq(null,B.Bc,!0),B.af,new A.qz(1,B.G6,new A.d6(B.yU,B.q)),s,1.25,B.Nb)}}
+return A.as2(A.Fq(null,B.Bc,!0),B.af,new A.qz(1,B.G4,new A.d6(B.yU,B.q)),s,1.25,B.Nb)}}
 A.nH.prototype={
 G(){return"MaterialType."+this.b}}
 A.wR.prototype={
@@ -52374,7 +52374,7 @@ gL6(){var s=this.f
 return s==null?this.f=this.a.c.OM():s},
 gafj(){var s,r,q,p=this,o=p.gfM(),n=p.r
 if(n!=null&&o.i(0,p.w))return n
-if(!isFinite(o.a)||!isFinite(o.b))s=B.FX
+if(!isFinite(o.a)||!isFinite(o.b))s=B.FW
 else if(o.i(0,B.i))s=p.gL6()
 else{r=p.gL6()
 q=A.a5(r).h("ac<1,lf>")
@@ -52769,7 +52769,7 @@ p=e==null?h.glr(0):e
 o=h.r
 o=o==null?g:o*a2+a1
 n=h.w
-n=n==null?g:B.Gt[B.j.dz(n.gnV(0),0,8)]
+n=n==null?g:B.Gs[B.j.dz(n.gnV(0),0,8)]
 m=h.y
 m=m==null?g:m*a6+a5
 l=h.z
@@ -60931,7 +60931,7 @@ break
 case 1:return A.O(q,r)}})
 return A.P($async$zv,r)},
 a0w(a,b){var s,r,q,p
-if(a===b)return B.FT
+if(a===b)return B.FS
 s=A.c([],t.QP)
 if(a==null)s.push(b)
 else{r=B.c.i5(B.dD,a)
@@ -62377,7 +62377,7 @@ A.jY.prototype={}
 A.J_.prototype={
 jH(a,b,c){var s,r,q,p,o,n=$.a7.ae$.d.c
 if(n==null||n.e==null)return!1
-for(s=t.q,r=0;r<2;++r){q=B.FK[r]
+for(s=t.q,r=0;r<2;++r){q=B.FJ[r]
 p=n.e
 p.toString
 o=A.alB(p,q,s)
@@ -65906,7 +65906,7 @@ i(a,b){var s=this
 if(b==null)return!1
 if(J.S(b)!==A.w(s))return!1
 return b instanceof A.e2&&b.a===s.a&&b.b==s.b&&b.d===s.d&&A.cM(null,null)},
-gu(a){return A.J(this.a,this.b,null,this.d,A.bt(B.FW),B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a)},
+gu(a){return A.J(this.a,this.b,null,this.d,A.bt(B.FV),B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a)},
 k(a){return"IconData(U+"+B.e.oa(B.j.jU(this.a,16).toUpperCase(),5,"0")+")"}}
 A.nq.prototype={
 c1(a){return!this.w.i(0,a.w)},
@@ -66915,7 +66915,7 @@ a=a8?a2:a4.fx
 if(a==null)a=a3.b.f.z
 a4=a8?a2:a4.fy
 if(a4==null)a4=a3.b.f.Q
-a0=new A.wZ(a5,a7,s,r,m,q,p,a6,f===!0,o,n,h,g,l,k,j,i,e,new A.q1(a2),B.FR,d===!0,c,b,a,a4,A.aBE(a3))
+a0=new A.wZ(a5,a7,s,r,m,q,p,a6,f===!0,o,n,h,g,l,k,j,i,e,new A.q1(a2),B.FQ,d===!0,c,b,a,a4,A.aBE(a3))
 if(!a0.i(0,a1.e))a1.av(new A.agr(a1,a0))},
 v9(){if(this.d==null)this.nj()},
 Pi(){this.nj()},
@@ -67275,7 +67275,7 @@ r.P(0,s.Sr(null,l))
 l.a.toString
 q=r.a
 p=0
-for(;!1;++p){o=B.FP[p]
+for(;!1;++p){o=B.FO[p]
 n=l.c
 n.toString
 m=new A.fV(o.C1(n),null,!0,B.kn,B.bj,new A.p8(new ($.V4())(B.bj)),B.bj)
@@ -67627,7 +67627,7 @@ J(a){var s,r,q=this,p=null,o=q.ga2y(),n=A.qf(a),m=q.bz$,l=q.d
 l===$&&A.a()
 s=q.a.ay
 if(l.gbm()==null){r=q.gHj()
-r=J.qr(r.slice(0),A.a5(r).c)}else r=B.FQ
+r=J.qr(r.slice(0),A.a5(r).c)}else r=B.FP
 return new A.nm(p,new A.cW(new A.a4B(q,a),A.wK(B.bo,new A.Ec(!1,A.amc(A.qe(!0,p,A.abL(m,new A.qL(r,s,l)),p,p,p,q.y,!1,p,p,p,p,p,!0),p,n),p),o,q.ga4Y(),p,p,o),p,t.w3),p)}}
 A.a4A.prototype={
 $1(a){var s,r=this.a
@@ -73333,7 +73333,7 @@ a.at=B.i1},
 $S:471}
 A.a82.prototype={
 $0(){var s,r=null,q=t.mf
-q=A.cD(new A.b2(B.Gm,new A.a81(),q),q.h("k.E"))
+q=A.cD(new A.b2(B.Gj,new A.a81(),q),q.h("k.E"))
 s=t.S
 return new A.iW(B.al,B.eo,A.aq(s),r,r,0,r,r,r,r,r,r,A.o(s,t.G),A.cV(s),this.a,q,A.DU(),A.o(s,t.c))},
 $S:472}
@@ -73791,7 +73791,7 @@ r.uk()
 return s.aN()},
 l(){var s,r,q,p,o=this
 for(s=o.b,r=s.length,q=o.gzx(),p=0;p<s.length;s.length===r||(0,A.t)(s),++p)s[p].K(0,q)
-o.b=B.FS
+o.b=B.FR
 o.y=!1
 o.ez()},
 cu(a,b){return a.dA(b)},
@@ -79563,7 +79563,7 @@ B.A1=new A.abO()
 B.P=new A.abP()
 B.cp=new A.abR()
 B.cU=new A.rS(0,0,0,0)
-B.FR=s([],A.as("z<aJY>"))
+B.FQ=s([],A.as("z<aJY>"))
 B.Ui=new A.abV()
 B.at=new A.acg()
 B.ez=new A.M1()
@@ -80100,66 +80100,66 @@ B.yb=new A.lX(2,"cover")
 B.E2=s([B.ST,B.SU,B.yb],A.as("z<lX>"))
 B.FD=s([1373.2198709594231,-1100.4251190754821,-7.278681089101213],t.n)
 B.Fj=s([-271.815969077903,559.6580465940733,-32.46047482791194],t.n)
-B.Gv=s([1.9622899599665666,-57.173814538844006,308.7233197812385],t.n)
-B.E4=s([B.FD,B.Fj,B.Gv],t.zg)
-B.Et=s([4,9,14,19],t.t)
-B.Gf=s([137,80,78,71,13,10,26,10],t.Z)
+B.Gu=s([1.9622899599665666,-57.173814538844006,308.7233197812385],t.n)
+B.E4=s([B.FD,B.Fj,B.Gu],t.zg)
+B.E8=s(["Dopa may show Google Mobile Ads banners on Android. Banners are requested only in locations enabled by the app, after the configured usage-day threshold, when there is no active Premium subscription, and when the applicable consent status allows ad requests. The version described in this policy does not use interstitial or rewarded ads. Settings provides privacy options when UMP indicates they are required.","When ads are loaded or displayed, Google\u2019s SDK may automatically collect and share with Google data such as:"],t.s)
+B.Eu=s([4,9,14,19],t.t)
+B.Gb=s([137,80,78,71,13,10,26,10],t.Z)
 B.Dw=new A.l4(0,"png")
 B.DE=new A.iA(B.Dw,!1,0,"png")
-B.Du=new A.jI(B.Gf,B.DE,0,"png")
-B.Gg=s([71,73,70,56,55,97],t.Z)
-B.Dt=new A.jI(B.Gg,B.fc,1,"gif87a")
+B.Du=new A.jI(B.Gb,B.DE,0,"png")
+B.Gc=s([71,73,70,56,55,97],t.Z)
+B.Dt=new A.jI(B.Gc,B.fc,1,"gif87a")
 B.Fz=s([71,73,70,56,57,97],t.Z)
 B.Ds=new A.jI(B.Fz,B.fc,2,"gif89a")
 B.E5=s([255,216,255],t.Z)
 B.Dx=new A.l4(2,"jpeg")
 B.DI=new A.iA(B.Dx,!1,3,"jpeg")
 B.Dv=new A.jI(B.E5,B.DI,3,"jpeg")
-B.ES=s([82,73,70,70,null,null,null,null,87,69,66,80],t.Z)
-B.Dr=new A.jI(B.ES,B.ml,4,"webp")
-B.EL=s([66,77],t.Z)
+B.ET=s([82,73,70,70,null,null,null,null,87,69,66,80],t.Z)
+B.Dr=new A.jI(B.ET,B.ml,4,"webp")
+B.EM=s([66,77],t.Z)
 B.Dy=new A.l4(4,"bmp")
 B.DG=new A.iA(B.Dy,!1,6,"bmp")
-B.Dq=new A.jI(B.EL,B.DG,5,"bmp")
-B.Ev=s([B.Du,B.Dt,B.Ds,B.Dv,B.Dr,B.Dq],A.as("z<jI>"))
+B.Dq=new A.jI(B.EM,B.DG,5,"bmp")
+B.Ew=s([B.Du,B.Dt,B.Ds,B.Dv,B.Dr,B.Dq],A.as("z<jI>"))
 B.ko=new A.C5(0,"named")
 B.yy=new A.C5(1,"anonymous")
-B.EE=s([B.ko,B.yy],A.as("z<C5>"))
-B.EG=s(["assets/apps/shadow_gpt/screen1.jpg","assets/apps/shadow_gpt/screen2.jpg"],t.s)
+B.EF=s([B.ko,B.yy],A.as("z<C5>"))
+B.EH=s(["assets/apps/shadow_gpt/screen1.jpg","assets/apps/shadow_gpt/screen2.jpg"],t.s)
 B.Fl=s([0.41233895,0.35762064,0.18051042],t.n)
-B.F1=s([0.2126,0.7152,0.0722],t.n)
-B.Gq=s([0.01932141,0.11916382,0.95034478],t.n)
-B.EH=s([B.Fl,B.F1,B.Gq],t.zg)
+B.F2=s([0.2126,0.7152,0.0722],t.n)
+B.Gp=s([0.01932141,0.11916382,0.95034478],t.n)
+B.EI=s([B.Fl,B.F2,B.Gp],t.zg)
 B.mt=s([0,4,12,1,5,13,3,7,15],t.t)
-B.EJ=s(["Intended audience and minimum age: Dopa is intended for people aged 18 years or older, including people who are exactly 18. Dopa does not ask users to enter identifying information to create an account. The Google Play target audience and age rating should match this audience. If the app is directed to children or included in the Designed for Families program, this policy, the Data safety form, and advertising SDKs must meet Google Play\u2019s additional requirements before publication."],t.s)
+B.EK=s(["Intended audience and minimum age: Dopa is intended for people aged 18 years or older, including people who are exactly 18. Dopa does not ask users to enter identifying information to create an account. The Google Play target audience and age rating should match this audience. If the app is directed to children or included in the Designed for Families program, this policy, the Data safety form, and advertising SDKs must meet Google Play\u2019s additional requirements before publication."],t.s)
 B.bv=new A.kd(0,"left")
 B.cR=new A.kd(1,"right")
 B.eh=new A.kd(2,"center")
 B.ei=new A.kd(3,"justify")
 B.b3=new A.kd(4,"start")
 B.h_=new A.kd(5,"end")
-B.ET=s([B.bv,B.cR,B.eh,B.ei,B.b3,B.h_],A.as("z<kd>"))
+B.EU=s([B.bv,B.cR,B.eh,B.ei,B.b3,B.h_],A.as("z<kd>"))
 B.F8=s([2,1.13276676],t.n)
-B.E8=s([2.18349805,1.20311921],t.n)
-B.G2=s([2.33888662,1.28698796],t.n)
-B.G5=s([2.48660575,1.36351941],t.n)
-B.EX=s([2.62226596,1.44717976],t.n)
-B.F4=s([2.7514899,1.53385819],t.n)
+B.E9=s([2.18349805,1.20311921],t.n)
+B.G0=s([2.33888662,1.28698796],t.n)
+B.G3=s([2.48660575,1.36351941],t.n)
+B.EY=s([2.62226596,1.44717976],t.n)
+B.F5=s([2.7514899,1.53385819],t.n)
 B.Fx=s([3.36298265,1.98288283],t.n)
 B.Fb=s([4.08649929,2.23811846],t.n)
 B.Fp=s([4.85481134,2.47563463],t.n)
-B.F0=s([5.62945551,2.72948597],t.n)
+B.F1=s([5.62945551,2.72948597],t.n)
 B.F9=s([6.43023796,2.98020421],t.n)
-B.mu=s([B.F8,B.E8,B.G2,B.G5,B.EX,B.F4,B.Fx,B.Fb,B.Fp,B.F0,B.F9],t.zg)
-B.EV=s(["Arial"],t.s)
-B.EW=s([B.hy,B.hz],A.as("z<um>"))
-B.EY=s(["-apple-system","BlinkMacSystemFont"],t.s)
+B.mu=s([B.F8,B.E9,B.G0,B.G3,B.EY,B.F5,B.Fx,B.Fb,B.Fp,B.F1,B.F9],t.zg)
+B.EW=s(["Arial"],t.s)
+B.EX=s([B.hy,B.hz],A.as("z<um>"))
+B.EZ=s(["-apple-system","BlinkMacSystemFont"],t.s)
 B.mv=s(["BlinkMacSystemFont"],t.s)
-B.F_=s([18,15,10,12,15,18,15,12,12],t.n)
-B.F2=s(["Depending on the features used, Dopa may process and store the following categories locally:"],t.s)
-B.F3=s(["App controller: Dokya\nApp name: Dopa\nPrivacy contact: dokysgame@gmail.com","The controller is responsible for keeping this information up to date."],t.s)
-B.F5=s(["Noto Color Emoji","Noto Sans Symbols","Noto Sans SC","Noto Sans TC","Noto Sans HK","Noto Sans JP","Noto Sans KR"],t.s)
-B.F7=s(["Local data remains on the device while the user keeps the app and does not delete it. There is no automatic expiration date for local history. Ads and data processed by Google are retained under Google\u2019s policies and controls, not Dopa\u2019s local storage mechanisms.","To erase Dopa\u2019s local information, users can select Settings > Delete my data in the app. This removes the library and its PDF copies, task plan and progress, optional name, selected apps, usage and blocking histories, and time settings. The accessibility-service permission and other permissions managed by Android are not revoked automatically; they are managed in the device settings.","Deleting data within Dopa does not erase information already processed by Google Mobile Ads or backups Android created before deletion. Users should use the Google and Android controls linked in this policy to manage that information. Uninstalling the app also does not guarantee immediate deletion of backups managed by Android or advertising data managed by Google.","Dopa does not offer account creation. Therefore, it does not maintain developer-server accounts that need to be deleted."],t.s)
+B.F0=s([18,15,10,12,15,18,15,12,12],t.n)
+B.F3=s(["Depending on the features used, Dopa may process and store the following categories locally:"],t.s)
+B.F4=s(["App controller: Dokya\nApp name: Dopa\nPrivacy contact: dokysgame@gmail.com","The controller is responsible for keeping this information up to date."],t.s)
+B.F6=s(["Noto Color Emoji","Noto Sans Symbols","Noto Sans SC","Noto Sans TC","Noto Sans HK","Noto Sans JP","Noto Sans KR"],t.s)
 B.Gw=new A.nB("en",null,"US")
 B.iS=s([B.Gw],t.ss)
 B.mw=s([0,41,61,101,131,181,251,301,360],t.n)
@@ -80206,55 +80206,52 @@ B.FB=s([B.Tc,B.Tf,B.Td,B.Te],A.as("z<kn>"))
 B.FC=s(["Dopa does not operate its own synchronization service. However, Dopa is not expressly excluded from Android system backups in the current Android configuration. If Android backup is enabled, Android may include certain private app data, such as preferences and compatible files, in a backup associated with the user\u2019s Google Account and restore it to a device. The availability, protection, retention, and deletion of those backups depend on Android, the device, and the user\u2019s backup settings; Dopa does not manage them."],t.s)
 B.FE=s([35,30,20,25,30,35,30,25,25],t.n)
 B.FF=s(["For questions about this policy or data handling, email dokysgame@gmail.com with \u201cPrivacy - Dopa\u201d in the subject line."],t.s)
-B.FG=s(["Show and manage the apps the user chooses to protect.","Track usage time for those apps and activate a pause when the limit is reached.","Prepare tasks, manage rewards, and show progress.","Store the PDF library and reading progress on the device.","Remember preferences and setup state.","Show ads, measure their performance, and prevent advertising fraud through Google Mobile Ads, where applicable."],t.s)
-B.FJ=s(["click","scroll"],t.s)
+B.FI=s(["click","scroll"],t.s)
 B.zf=new A.pt()
 B.jx=new A.K2(1,"page")
 B.jy=new A.eE(B.aM,B.jx)
-B.FK=s([B.zf,B.jy],A.as("z<aY>"))
-B.FT=s([],t.QP)
+B.FJ=s([B.zf,B.jy],A.as("z<aY>"))
+B.FS=s([],t.QP)
 B.mB=s([],A.as("z<aJI>"))
-B.FY=s([],t.E)
-B.FU=s([],t.fJ)
-B.FX=s([],t.ER)
-B.FZ=s([],t.tc)
+B.FX=s([],t.E)
+B.FT=s([],t.fJ)
+B.FW=s([],t.ER)
+B.FY=s([],t.tc)
 B.fh=s([],t.jl)
-B.FQ=s([],t.wi)
-B.FP=s([],A.as("z<arG<@>>"))
+B.FP=s([],t.wi)
+B.FO=s([],A.as("z<arG<@>>"))
 B.iV=s([],t.AO)
-B.FS=s([],t.D1)
+B.FR=s([],t.D1)
 B.dC=s([],t.QF)
 B.aC=s([],t.s)
 B.an=s([],t.oU)
-B.FV=s([],t.Lx)
+B.FU=s([],t.Lx)
 B.Uo=s([],t.F)
-B.FO=s([],t.n)
-B.FN=s([],t.t)
+B.FN=s([],t.n)
+B.FM=s([],t.t)
 B.mA=s([],t.ee)
-B.FW=s([],t.XS)
-B.G_=s(["Dopa\u2019s code does not include a developer-operated server or an app-owned analytics or synchronization system that receives the local data described in Section 3. Third-party communication is limited to Google services required for ads and Android backups that may occur according to device settings. Google processes advertising SDK information under its own terms and policies.","Dopa does not sell local protection data, PDF documents, or personal reading history. It does not share them with advertisers through its own server."],t.s)
-B.G3=s(["IP address, which Google may use to estimate a general location.","Interactions with the app and ads, such as launches, taps, and ad views.","App or SDK diagnostics and performance information.","Device or account identifiers, such as Android Advertising ID or App Set ID, depending on configuration, availability, and SDK version."],t.s)
+B.FV=s([],t.XS)
+B.G1=s(["IP address, which Google may use to estimate a general location.","Interactions with the app and ads, such as launches, taps, and ad views.","App or SDK diagnostics and performance information.","Device or account identifiers, such as Android Advertising ID or App Set ID, depending on configuration, availability, and SDK version."],t.s)
 B.IS=new A.j(0,2)
 B.z8=new A.dm(0.75,B.d6,B.l9,B.IS,1.5)
-B.G6=s([B.z8],t.sq)
-B.G7=s(["Local data is stored in the app\u2019s private areas, protected by Android and its app-isolation controls. Dopa does not keep a copy on its own servers. Transmission associated with Google Mobile Ads is handled by Google\u2019s SDK; Google says it encrypts data collected by that SDK in transit. No storage or transmission method can guarantee absolute security, so users should also protect their device and Google Account."],t.s)
-B.Gc=s(["Dopa may show Google Mobile Ads banners on Android. Banners are requested only in locations enabled by the app and after the configured usage-day threshold. The version described in this policy does not use interstitial or rewarded ads.","When ads are loaded or displayed, Google\u2019s SDK may automatically collect and share with Google data such as:"],t.s)
+B.G4=s([B.z8],t.sq)
+B.G5=s(["Local data is stored in the app\u2019s private areas, protected by Android and its app-isolation controls. Dopa does not keep a copy on its own servers. Transmission associated with Google Mobile Ads is handled by Google\u2019s SDK; Google says it encrypts data collected by that SDK in transit. No storage or transmission method can guarantee absolute security, so users should also protect their device and Google Account."],t.s)
+B.Ga=s(["Local data remains on the device while the user keeps the app and does not delete it. There is no automatic expiration date for local history. Ads and data processed by Google are retained under Google\u2019s policies and controls, not Dopa\u2019s local storage mechanisms.","To erase Dopa\u2019s local information, users can select Settings > Delete my data in the app. This removes the library and its PDF copies, task plan and progress, optional name, apps selected for protection or as readers, usage and blocking histories, and time settings. It does not cancel a subscription or delete purchase records held by Google Play; subscriptions are managed through Google Play. The accessibility-service permission and other permissions managed by Android are not revoked automatically; they are managed in device settings.","Deleting data within Dopa does not erase information already processed by Google Mobile Ads or backups Android created before deletion. Users should use the Google and Android controls linked in this policy to manage that information. Uninstalling the app also does not guarantee immediate deletion of backups managed by Android or advertising data managed by Google.","Dopa does not offer account creation. Therefore, it does not maintain developer-server accounts that need to be deleted."],t.s)
 B.dD=s([B.bT,B.bh,B.et,B.eu,B.hx],t.QP)
-B.Gd=s(["Optional name or nickname: text entered by the user to personalize the experience. It is stored on the device and is not sent to the developer.","Available and selected apps: Android provides the names, icons, and package names of apps that can be launched. The list is shown so the user can choose which apps to protect. Dopa stores the selection, not a persistent copy of the entire inventory it queried.","Reader apps: if the user configures external apps as readers, Dopa stores their package names locally and records how much time each spends in the foreground to calculate rewards. Dopa may also show a silent notification with the remaining time.","Protection data: when the accessibility service is enabled, it receives window-change events and the associated package name to identify the app in the foreground. Dopa uses this information to count time in selected apps, show a pause when the allowance runs out, and store daily usage of protected apps locally.","Blocking history: for selected apps, Dopa may store the date and time of a block, challenge results, and whether the user chose to return to the blocked app. This history supports Dopa\u2019s progress screens.","Usage data for averages: if the user grants optional access to Android usage data, Dopa may query the foreground time of an app for recent full days to show averages. When the user confirms adding a protected app, its initial average may be stored on the device as a reference.","Plan and progress: enabled games, number and difficulty of tasks, completed tasks, rewards, and time balance.","Reading library: imported PDF files are copied to the app\u2019s private storage. Library details such as title, page count, current page, reading time, and related rewards are also stored. Dopa does not send these documents to the developer or Google Mobile Ads.","App preferences and state: language, theme, settings, tutorial steps, and a local usage-day counter used to determine when banner ads may be requested."],t.s)
-B.Ge=s(["Dopa does not have user accounts or its own server to which it sends the name chosen by the user, selected apps, protection history, tasks, PDF files, or reading progress. This information is processed and stored on the device to provide the app\u2019s features.","The exception is advertising: when an ad is requested, Dopa integrates Google\u2019s Google Mobile Ads SDK. That SDK may collect and send Google certain device, app-usage, and ad-interaction data to provide, measure, and protect the advertising service. Android backups enabled by the user may also apply, as explained below."],t.s)
-B.EN=s([0.001200833568784504,0.002389694492170889,0.0002795742885861124],t.n)
-B.FL=s([0.0005891086651375999,0.0029785502573438758,0.0003270666104008398],t.n)
-B.EZ=s([0.00010146692491640572,0.0005364214359186694,0.0032979401770712076],t.n)
-B.Gj=s([B.EN,B.FL,B.EZ],t.zg)
-B.Gk=s([45,95,45,20,45,90,45,45,45],t.n)
-B.Gl=s([120,120,20,45,20,15,20,120,120],t.n)
+B.EO=s([0.001200833568784504,0.002389694492170889,0.0002795742885861124],t.n)
+B.FK=s([0.0005891086651375999,0.0029785502573438758,0.0003270666104008398],t.n)
+B.F_=s([0.00010146692491640572,0.0005364214359186694,0.0032979401770712076],t.n)
+B.Gf=s([B.EO,B.FK,B.F_],t.zg)
+B.Gg=s([45,95,45,20,45,90,45,45,45],t.n)
+B.Gh=s([120,120,20,45,20,15,20,120,120],t.n)
+B.Gi=s(["Dopa does not have user accounts or its own server to which it sends the name chosen by the user, selected apps, protection history, tasks, PDF files, or reading progress. This information is processed and stored on the device to provide the app\u2019s features.","The exceptions are Google Play services used to process or restore a Premium subscription, and Google\u2019s Google Mobile Ads SDK when an ad is requested. These services may process purchase information or certain device, app-usage, and ad-interaction data to provide their services. Android backups enabled by the user may also apply, as explained below."],t.s)
 B.aq=new A.fa(0,"touch")
 B.aU=new A.fa(1,"mouse")
 B.bM=new A.fa(2,"stylus")
 B.dY=new A.fa(3,"invertedStylus")
 B.be=new A.fa(4,"trackpad")
 B.bN=new A.fa(5,"unknown")
-B.Gm=s([B.aq,B.aU,B.bM,B.dY,B.be,B.bN],A.as("z<fa>"))
+B.Gj=s([B.aq,B.aU,B.bM,B.dY,B.be,B.bN],A.as("z<fa>"))
 B.cB=new A.fL(0,"controlModifier")
 B.cC=new A.fL(1,"shiftModifier")
 B.cD=new A.fL(2,"altModifier")
@@ -80265,9 +80262,11 @@ B.jg=new A.fL(6,"scrollLockModifier")
 B.jh=new A.fL(7,"functionModifier")
 B.rJ=new A.fL(8,"symbolModifier")
 B.mC=s([B.cB,B.cC,B.cD,B.cE,B.je,B.jf,B.jg,B.jh,B.rJ],A.as("z<fL>"))
+B.Gl=s(["Show and manage the apps the user chooses to protect.","Track usage time for those apps and activate a pause when the limit is reached.","Prepare tasks, manage rewards, and show progress.","Store the PDF library and reading progress on the device.","Remember preferences and setup state.","Show ads, measure their performance, and prevent advertising fraud through Google Mobile Ads, where applicable.","Process purchases and restores of the Premium subscription through Google Play Billing."],t.s)
+B.Gm=s(["Optional name or nickname: text entered by the user to personalize the experience. It is stored on the device and is not sent to the developer.","Available and selected apps: Android provides the names, icons, and package names of apps that can be launched. The list is shown so the user can choose which apps to protect. Dopa stores the selection, not a persistent copy of the entire inventory it queried.","Reader apps: if the user configures external apps as readers, Dopa stores their package names locally and records how much time each spends in the foreground to calculate rewards. Dopa may also show a silent notification with the remaining time.","Protection data: when the accessibility service is enabled, it receives window-change events and the associated package name to identify the app in the foreground. Dopa uses this information to count time in selected apps, show a pause when the allowance runs out, and store daily usage of protected apps locally.","Blocking history: for selected apps, Dopa may store the date and time of a block, challenge results, and whether the user chose to return to the blocked app. This history supports Dopa\u2019s progress screens.","Usage data for averages: if the user grants optional access to Android usage data, Dopa may query the foreground time of an app for recent full days to show averages. When the user confirms adding a protected app, its initial average may be stored on the device as a reference.","Plan and progress: enabled games, number and difficulty of tasks, completed tasks, rewards, and time balance.","Reading library: imported PDF files are copied to the app\u2019s private storage. Library details such as title, page count, current page, reading time, and related rewards are also stored. Dopa does not send these documents to the developer or Google Mobile Ads.","Premium subscription: Google Play manages purchases and restores and returns the product and transaction status to Dopa to enable features. Dopa processes this status on the device and does not maintain an account or its own billing server.","App preferences and state: language, theme, settings, tutorial steps, and a local usage-day counter used to determine when banner ads may be requested."],t.s)
 B.iW=s([!0,!1],t.HZ)
-B.Gp=s(["Dopa processes the local data described above to:"],t.s)
-B.Gr=s(["pointerdown","pointermove","pointerleave","pointerup","pointercancel","touchstart","touchend","touchmove","touchcancel","mousedown","mousemove","mouseleave","mouseup","wheel"],t.s)
+B.Go=s(["Dopa processes the local data described above to:"],t.s)
+B.Gq=s(["pointerdown","pointermove","pointerleave","pointerup","pointercancel","touchstart","touchend","touchmove","touchcancel","mousedown","mousemove","mouseleave","mouseup","wheel"],t.s)
 B.CY=new A.eZ(100)
 B.CZ=new A.eZ(200)
 B.D_=new A.eZ(300)
@@ -80277,8 +80276,8 @@ B.D0=new A.eZ(600)
 B.cx=new A.eZ(700)
 B.D1=new A.eZ(800)
 B.f8=new A.eZ(900)
-B.Gt=s([B.CY,B.CZ,B.D_,B.B,B.am,B.D0,B.cx,B.D1,B.f8],A.as("z<eZ>"))
-B.Gu=s([0.015176349177441876,0.045529047532325624,0.07588174588720938,0.10623444424209313,0.13658714259697685,0.16693984095186062,0.19729253930674434,0.2276452376616281,0.2579979360165119,0.28835063437139563,0.3188300904430532,0.350925934958123,0.3848314933096426,0.42057480301049466,0.458183274052838,0.4976837250274023,0.5391024159806381,0.5824650784040898,0.6277969426914107,0.6751227633498623,0.7244668422128921,0.775853049866786,0.829304845476233,0.8848452951698498,0.942497089126609,1.0022825574869039,1.0642236851973577,1.1283421258858297,1.1946592148522128,1.2631959812511864,1.3339731595349034,1.407011200216447,1.4823302800086415,1.5599503113873272,1.6398909516233677,1.7221716113234105,1.8068114625156377,1.8938294463134073,1.9832442801866852,2.075074464868551,2.1693382909216234,2.2660538449872063,2.36523901573795,2.4669114995532007,2.5710888059345764,2.6777882626779785,2.7870270208169257,2.898822059350997,3.0131901897720907,3.1301480604002863,3.2497121605402226,3.3718988244681087,3.4967242352587946,3.624204428461639,3.754355295633311,3.887192587735158,4.022731918402185,4.160988767090289,4.301978482107941,4.445716283538092,4.592217266055746,4.741496401646282,4.893568542229298,5.048448422192488,5.20615066083972,5.3666897647573375,5.5300801301023865,5.696336044816294,5.865471690767354,6.037501145825082,6.212438385869475,6.390297286737924,6.571091626112461,6.7548350853498045,6.941541251256611,7.131223617812143,7.323895587840543,7.5195704746346665,7.7182615035334345,7.919981813454504,8.124744458384042,8.332562408825165,8.543448553206703,8.757415699253682,8.974476575321063,9.194643831691977,9.417930041841839,9.644347703669503,9.873909240696694,10.106627003236781,10.342513269534024,10.58158024687427,10.8238400726681,11.069304815507364,11.317986476196008,11.569896988756009,11.825048221409341,12.083451977536606,12.345119996613247,12.610063955123938,12.878295467455942,13.149826086772048,13.42466730586372,13.702830557985108,13.984327217668513,14.269168601521828,14.55736596900856,14.848930523210871,15.143873411576273,15.44220572664832,15.743938506781891,16.04908273684337,16.35764934889634,16.66964922287304,16.985093187232053,17.30399201960269,17.62635644741625,17.95219714852476,18.281524751807332,18.614349837764564,18.95068293910138,19.290534541298456,19.633915083172692,19.98083495742689,20.331304511189067,20.685334046541502,21.042933821039977,21.404114048223256,21.76888489811322,22.137256497705877,22.50923893145328,22.884842241736916,23.264076429332462,23.6469514538663,24.033477234264016,24.42366364919083,24.817520537484558,25.21505769858089,25.61628489293138,26.021211842414342,26.429848230738664,26.842203703840827,27.258287870275353,27.678110301598522,28.10168053274597,28.529008062403893,28.96010235337422,29.39497283293396,29.83362889318845,30.276079891419332,30.722335150426627,31.172403958865512,31.62629557157785,32.08401920991837,32.54558406207592,33.010999283389665,33.4802739966603,33.953417292456834,34.430438229418264,34.911345834551085,35.39614910352207,35.88485700094671,36.37747846067349,36.87402238606382,37.37449765026789,37.87891309649659,38.38727753828926,38.89959975977785,39.41588851594697,39.93615253289054,40.460400508064545,40.98864111053629,41.520882981230194,42.05713473317016,42.597404951718396,43.141702194811224,43.6900349931913,44.24241185063697,44.798841244188324,45.35933162437017,45.92389141541209,46.49252901546552,47.065252796817916,47.64207110610409,48.22299226451468,48.808024568002054,49.3971762874833,49.9904556690408,50.587870934119984,51.189430279724725,51.79514187861014,52.40501387947288,53.0190544071392,53.637271562750364,54.259673423945976,54.88626804504493,55.517063457223934,56.15206766869424,56.79128866487574,57.43473440856916,58.08241284012621,58.734331877617365,59.39049941699807,60.05092333227251,60.715611475655585,61.38457167773311,62.057811747619894,62.7353394731159,63.417162620860914,64.10328893648692,64.79372614476921,65.48848194977529,66.18756403501224,66.89098006357258,67.59873767827808,68.31084450182222,69.02730813691093,69.74813616640164,70.47333615344107,71.20291564160104,71.93688215501312,72.67524319850172,73.41800625771542,74.16517879925733,74.9167682708136,75.67278210128072,76.43322770089146,77.1981124613393,77.96744375590167,78.74122893956174,79.51947534912904,80.30219030335869,81.08938110306934,81.88105503125999,82.67721935322541,83.4778813166706,84.28304815182372,85.09272707154808,85.90692527145302,86.72564993000343,87.54890820862819,88.3767072518277,89.2090541872801,90.04595612594655,90.88742016217518,91.73345337380438,92.58406282226491,93.43925555268066,94.29903859396902,95.16341895893969,96.03240364439274,96.9059996312159,97.78421388448044,98.6670533535366,99.55452497210776],t.n)
+B.Gs=s([B.CY,B.CZ,B.D_,B.B,B.am,B.D0,B.cx,B.D1,B.f8],A.as("z<eZ>"))
+B.Gt=s([0.015176349177441876,0.045529047532325624,0.07588174588720938,0.10623444424209313,0.13658714259697685,0.16693984095186062,0.19729253930674434,0.2276452376616281,0.2579979360165119,0.28835063437139563,0.3188300904430532,0.350925934958123,0.3848314933096426,0.42057480301049466,0.458183274052838,0.4976837250274023,0.5391024159806381,0.5824650784040898,0.6277969426914107,0.6751227633498623,0.7244668422128921,0.775853049866786,0.829304845476233,0.8848452951698498,0.942497089126609,1.0022825574869039,1.0642236851973577,1.1283421258858297,1.1946592148522128,1.2631959812511864,1.3339731595349034,1.407011200216447,1.4823302800086415,1.5599503113873272,1.6398909516233677,1.7221716113234105,1.8068114625156377,1.8938294463134073,1.9832442801866852,2.075074464868551,2.1693382909216234,2.2660538449872063,2.36523901573795,2.4669114995532007,2.5710888059345764,2.6777882626779785,2.7870270208169257,2.898822059350997,3.0131901897720907,3.1301480604002863,3.2497121605402226,3.3718988244681087,3.4967242352587946,3.624204428461639,3.754355295633311,3.887192587735158,4.022731918402185,4.160988767090289,4.301978482107941,4.445716283538092,4.592217266055746,4.741496401646282,4.893568542229298,5.048448422192488,5.20615066083972,5.3666897647573375,5.5300801301023865,5.696336044816294,5.865471690767354,6.037501145825082,6.212438385869475,6.390297286737924,6.571091626112461,6.7548350853498045,6.941541251256611,7.131223617812143,7.323895587840543,7.5195704746346665,7.7182615035334345,7.919981813454504,8.124744458384042,8.332562408825165,8.543448553206703,8.757415699253682,8.974476575321063,9.194643831691977,9.417930041841839,9.644347703669503,9.873909240696694,10.106627003236781,10.342513269534024,10.58158024687427,10.8238400726681,11.069304815507364,11.317986476196008,11.569896988756009,11.825048221409341,12.083451977536606,12.345119996613247,12.610063955123938,12.878295467455942,13.149826086772048,13.42466730586372,13.702830557985108,13.984327217668513,14.269168601521828,14.55736596900856,14.848930523210871,15.143873411576273,15.44220572664832,15.743938506781891,16.04908273684337,16.35764934889634,16.66964922287304,16.985093187232053,17.30399201960269,17.62635644741625,17.95219714852476,18.281524751807332,18.614349837764564,18.95068293910138,19.290534541298456,19.633915083172692,19.98083495742689,20.331304511189067,20.685334046541502,21.042933821039977,21.404114048223256,21.76888489811322,22.137256497705877,22.50923893145328,22.884842241736916,23.264076429332462,23.6469514538663,24.033477234264016,24.42366364919083,24.817520537484558,25.21505769858089,25.61628489293138,26.021211842414342,26.429848230738664,26.842203703840827,27.258287870275353,27.678110301598522,28.10168053274597,28.529008062403893,28.96010235337422,29.39497283293396,29.83362889318845,30.276079891419332,30.722335150426627,31.172403958865512,31.62629557157785,32.08401920991837,32.54558406207592,33.010999283389665,33.4802739966603,33.953417292456834,34.430438229418264,34.911345834551085,35.39614910352207,35.88485700094671,36.37747846067349,36.87402238606382,37.37449765026789,37.87891309649659,38.38727753828926,38.89959975977785,39.41588851594697,39.93615253289054,40.460400508064545,40.98864111053629,41.520882981230194,42.05713473317016,42.597404951718396,43.141702194811224,43.6900349931913,44.24241185063697,44.798841244188324,45.35933162437017,45.92389141541209,46.49252901546552,47.065252796817916,47.64207110610409,48.22299226451468,48.808024568002054,49.3971762874833,49.9904556690408,50.587870934119984,51.189430279724725,51.79514187861014,52.40501387947288,53.0190544071392,53.637271562750364,54.259673423945976,54.88626804504493,55.517063457223934,56.15206766869424,56.79128866487574,57.43473440856916,58.08241284012621,58.734331877617365,59.39049941699807,60.05092333227251,60.715611475655585,61.38457167773311,62.057811747619894,62.7353394731159,63.417162620860914,64.10328893648692,64.79372614476921,65.48848194977529,66.18756403501224,66.89098006357258,67.59873767827808,68.31084450182222,69.02730813691093,69.74813616640164,70.47333615344107,71.20291564160104,71.93688215501312,72.67524319850172,73.41800625771542,74.16517879925733,74.9167682708136,75.67278210128072,76.43322770089146,77.1981124613393,77.96744375590167,78.74122893956174,79.51947534912904,80.30219030335869,81.08938110306934,81.88105503125999,82.67721935322541,83.4778813166706,84.28304815182372,85.09272707154808,85.90692527145302,86.72564993000343,87.54890820862819,88.3767072518277,89.2090541872801,90.04595612594655,90.88742016217518,91.73345337380438,92.58406282226491,93.43925555268066,94.29903859396902,95.16341895893969,96.03240364439274,96.9059996312159,97.78421388448044,98.6670533535366,99.55452497210776],t.n)
 B.KI=new A.a8(0.7078,8.3194)
 B.KB=new A.a8(0.7895,2.4523)
 B.KT=new A.a8(0.8379,1.8528)
@@ -80293,6 +80292,7 @@ B.KC=new A.a8(0.9594,1.3212)
 B.KF=new A.a8(0.9653,1.3032)
 B.KO=new A.a8(0.9705,1.288)
 B.mD=s([B.KI,B.KB,B.KT,B.Kx,B.KD,B.Ky,B.KA,B.Kz,B.KE,B.Kv,B.KC,B.KF,B.KO],A.as("z<+(M,M)>"))
+B.Gv=s(["Dopa\u2019s code does not include a developer-operated server or an app-owned analytics or synchronization system that receives the local data described in Section 3. Third-party communication includes Google Play Billing to process or restore subscriptions, Google Mobile Ads for ads allowed by the app and applicable consent settings, and Android backups that may occur according to device settings. Google processes information for these services under its own terms and policies.","Dopa does not sell local protection data, PDF documents, or personal reading history. It does not share them with advertisers through its own server."],t.s)
 B.m=new A.wN(0,"ignored")
 B.ao=new A.f(4294967304)
 B.c_=new A.f(4294967323)
@@ -80848,82 +80848,82 @@ B.jb=new A.bT(B.aF,[],A.as("bT<v,@>"))
 B.rC=new A.bT(B.aF,[],A.as("bT<zc,@>"))
 B.Ie=new A.bT(B.aF,[],A.as("bT<eH,ct>"))
 B.rz=new A.bT(B.aF,[],A.as("bT<eH,nj<ct>>"))
-B.Em=s([42,null,null,8589935146],t.Z)
-B.En=s([43,null,null,8589935147],t.Z)
-B.Eo=s([45,null,null,8589935149],t.Z)
-B.Ep=s([46,null,null,8589935150],t.Z)
-B.Eq=s([47,null,null,8589935151],t.Z)
-B.Er=s([48,null,null,8589935152],t.Z)
-B.Es=s([49,null,null,8589935153],t.Z)
-B.Eu=s([50,null,null,8589935154],t.Z)
-B.Ew=s([51,null,null,8589935155],t.Z)
-B.Ex=s([52,null,null,8589935156],t.Z)
-B.Ey=s([53,null,null,8589935157],t.Z)
-B.Ez=s([54,null,null,8589935158],t.Z)
-B.EA=s([55,null,null,8589935159],t.Z)
-B.EB=s([56,null,null,8589935160],t.Z)
-B.ED=s([57,null,null,8589935161],t.Z)
+B.En=s([42,null,null,8589935146],t.Z)
+B.Eo=s([43,null,null,8589935147],t.Z)
+B.Ep=s([45,null,null,8589935149],t.Z)
+B.Eq=s([46,null,null,8589935150],t.Z)
+B.Er=s([47,null,null,8589935151],t.Z)
+B.Es=s([48,null,null,8589935152],t.Z)
+B.Et=s([49,null,null,8589935153],t.Z)
+B.Ev=s([50,null,null,8589935154],t.Z)
+B.Ex=s([51,null,null,8589935155],t.Z)
+B.Ey=s([52,null,null,8589935156],t.Z)
+B.Ez=s([53,null,null,8589935157],t.Z)
+B.EA=s([54,null,null,8589935158],t.Z)
+B.EB=s([55,null,null,8589935159],t.Z)
+B.EC=s([56,null,null,8589935160],t.Z)
+B.EE=s([57,null,null,8589935161],t.Z)
 B.Fr=s([8589934852,8589934852,8589934853,null],t.Z)
-B.Eb=s([4294967555,null,4294967555,null],t.Z)
-B.Ec=s([4294968065,null,null,8589935154],t.Z)
-B.Ed=s([4294968066,null,null,8589935156],t.Z)
-B.Ee=s([4294968067,null,null,8589935158],t.Z)
-B.Ef=s([4294968068,null,null,8589935160],t.Z)
-B.Ek=s([4294968321,null,null,8589935157],t.Z)
+B.Ec=s([4294967555,null,4294967555,null],t.Z)
+B.Ed=s([4294968065,null,null,8589935154],t.Z)
+B.Ee=s([4294968066,null,null,8589935156],t.Z)
+B.Ef=s([4294968067,null,null,8589935158],t.Z)
+B.Eg=s([4294968068,null,null,8589935160],t.Z)
+B.El=s([4294968321,null,null,8589935157],t.Z)
 B.Fs=s([8589934848,8589934848,8589934849,null],t.Z)
-B.Ea=s([4294967423,null,null,8589935150],t.Z)
-B.Eg=s([4294968069,null,null,8589935153],t.Z)
-B.E9=s([4294967309,null,null,8589935117],t.Z)
-B.Eh=s([4294968070,null,null,8589935159],t.Z)
-B.El=s([4294968327,null,null,8589935152],t.Z)
+B.Eb=s([4294967423,null,null,8589935150],t.Z)
+B.Eh=s([4294968069,null,null,8589935153],t.Z)
+B.Ea=s([4294967309,null,null,8589935117],t.Z)
+B.Ei=s([4294968070,null,null,8589935159],t.Z)
+B.Em=s([4294968327,null,null,8589935152],t.Z)
 B.Ft=s([8589934854,8589934854,8589934855,null],t.Z)
-B.Ei=s([4294968071,null,null,8589935155],t.Z)
-B.Ej=s([4294968072,null,null,8589935161],t.Z)
+B.Ej=s([4294968071,null,null,8589935155],t.Z)
+B.Ek=s([4294968072,null,null,8589935161],t.Z)
 B.Fu=s([8589934850,8589934850,8589934851,null],t.Z)
-B.rD=new A.cg(["*",B.Em,"+",B.En,"-",B.Eo,".",B.Ep,"/",B.Eq,"0",B.Er,"1",B.Es,"2",B.Eu,"3",B.Ew,"4",B.Ex,"5",B.Ey,"6",B.Ez,"7",B.EA,"8",B.EB,"9",B.ED,"Alt",B.Fr,"AltGraph",B.Eb,"ArrowDown",B.Ec,"ArrowLeft",B.Ed,"ArrowRight",B.Ee,"ArrowUp",B.Ef,"Clear",B.Ek,"Control",B.Fs,"Delete",B.Ea,"End",B.Eg,"Enter",B.E9,"Home",B.Eh,"Insert",B.El,"Meta",B.Ft,"PageDown",B.Ei,"PageUp",B.Ej,"Shift",B.Fu],A.as("cg<v,K<q?>>"))
-B.EC=s([B.mK,null,null,B.rq],t.L)
-B.G0=s([B.rc,null,null,B.rr],t.L)
-B.F6=s([B.rd,null,null,B.rs],t.L)
+B.rD=new A.cg(["*",B.En,"+",B.Eo,"-",B.Ep,".",B.Eq,"/",B.Er,"0",B.Es,"1",B.Et,"2",B.Ev,"3",B.Ex,"4",B.Ey,"5",B.Ez,"6",B.EA,"7",B.EB,"8",B.EC,"9",B.EE,"Alt",B.Fr,"AltGraph",B.Ec,"ArrowDown",B.Ed,"ArrowLeft",B.Ee,"ArrowRight",B.Ef,"ArrowUp",B.Eg,"Clear",B.El,"Control",B.Fs,"Delete",B.Eb,"End",B.Eh,"Enter",B.Ea,"Home",B.Ei,"Insert",B.Em,"Meta",B.Ft,"PageDown",B.Ej,"PageUp",B.Ek,"Shift",B.Fu],A.as("cg<v,K<q?>>"))
+B.ED=s([B.mK,null,null,B.rq],t.L)
+B.FZ=s([B.rc,null,null,B.rr],t.L)
+B.F7=s([B.rd,null,null,B.rs],t.L)
 B.Fw=s([B.re,null,null,B.c3],t.L)
 B.E1=s([B.rf,null,null,B.rt],t.L)
-B.Gh=s([B.rg,null,null,B.j5],t.L)
-B.Gb=s([B.rh,null,null,B.dM],t.L)
-B.EM=s([B.ri,null,null,B.c4],t.L)
-B.Go=s([B.rj,null,null,B.dN],t.L)
-B.Ga=s([B.rk,null,null,B.c5],t.L)
-B.EK=s([B.rl,null,null,B.j6],t.L)
+B.Gd=s([B.rg,null,null,B.j5],t.L)
+B.G9=s([B.rh,null,null,B.dM],t.L)
+B.EN=s([B.ri,null,null,B.c4],t.L)
+B.Gn=s([B.rj,null,null,B.dN],t.L)
+B.G8=s([B.rk,null,null,B.c5],t.L)
+B.EL=s([B.rl,null,null,B.j6],t.L)
 B.E6=s([B.rm,null,null,B.c6],t.L)
-B.EU=s([B.rn,null,null,B.dO],t.L)
-B.G1=s([B.ro,null,null,B.c7],t.L)
-B.G4=s([B.rp,null,null,B.dP],t.L)
-B.EO=s([B.dK,B.dK,B.fo,null],t.L)
-B.Gi=s([B.fk,null,B.fk,null],t.L)
+B.EV=s([B.rn,null,null,B.dO],t.L)
+B.G_=s([B.ro,null,null,B.c7],t.L)
+B.G2=s([B.rp,null,null,B.dP],t.L)
+B.EP=s([B.dK,B.dK,B.fo,null],t.L)
+B.Ge=s([B.fk,null,B.fk,null],t.L)
 B.Fc=s([B.bb,null,null,B.c4],t.L)
 B.Fd=s([B.b_,null,null,B.c5],t.L)
 B.Fe=s([B.b0,null,null,B.c6],t.L)
-B.Gn=s([B.bc,null,null,B.c7],t.L)
-B.G8=s([B.j_,null,null,B.j6],t.L)
-B.EP=s([B.dJ,B.dJ,B.fn,null],t.L)
-B.FH=s([B.ap,null,null,B.c3],t.L)
+B.Gk=s([B.bc,null,null,B.c7],t.L)
+B.G6=s([B.j_,null,null,B.j6],t.L)
+B.EQ=s([B.dJ,B.dJ,B.fn,null],t.L)
+B.FG=s([B.ap,null,null,B.c3],t.L)
 B.Ff=s([B.c0,null,null,B.dM],t.L)
-B.EI=s([B.fj,null,null,B.j4],t.L)
+B.EJ=s([B.fj,null,null,B.j4],t.L)
 B.Fg=s([B.c1,null,null,B.dO],t.L)
-B.G9=s([B.dI,null,null,B.j5],t.L)
-B.EQ=s([B.dL,B.dL,B.fp,null],t.L)
+B.G7=s([B.dI,null,null,B.j5],t.L)
+B.ER=s([B.dL,B.dL,B.fp,null],t.L)
 B.Fh=s([B.dG,null,null,B.dN],t.L)
-B.FM=s([B.dH,null,null,B.dP],t.L)
-B.ER=s([B.bK,B.bK,B.c2,null],t.L)
-B.If=new A.cg(["*",B.EC,"+",B.G0,"-",B.F6,".",B.Fw,"/",B.E1,"0",B.Gh,"1",B.Gb,"2",B.EM,"3",B.Go,"4",B.Ga,"5",B.EK,"6",B.E6,"7",B.EU,"8",B.G1,"9",B.G4,"Alt",B.EO,"AltGraph",B.Gi,"ArrowDown",B.Fc,"ArrowLeft",B.Fd,"ArrowRight",B.Fe,"ArrowUp",B.Gn,"Clear",B.G8,"Control",B.EP,"Delete",B.FH,"End",B.Ff,"Enter",B.EI,"Home",B.Fg,"Insert",B.G9,"Meta",B.EQ,"PageDown",B.Fh,"PageUp",B.FM,"Shift",B.ER],A.as("cg<v,K<f?>>"))
+B.FL=s([B.dH,null,null,B.dP],t.L)
+B.ES=s([B.bK,B.bK,B.c2,null],t.L)
+B.If=new A.cg(["*",B.ED,"+",B.FZ,"-",B.F7,".",B.Fw,"/",B.E1,"0",B.Gd,"1",B.G9,"2",B.EN,"3",B.Gn,"4",B.G8,"5",B.EL,"6",B.E6,"7",B.EV,"8",B.G_,"9",B.G2,"Alt",B.EP,"AltGraph",B.Ge,"ArrowDown",B.Fc,"ArrowLeft",B.Fd,"ArrowRight",B.Fe,"ArrowUp",B.Gk,"Clear",B.G6,"Control",B.EQ,"Delete",B.FG,"End",B.Ff,"Enter",B.EJ,"Home",B.Fg,"Insert",B.G7,"Meta",B.ER,"PageDown",B.Fh,"PageUp",B.FL,"Shift",B.ES],A.as("cg<v,K<f?>>"))
 B.IL={KeyA:0,KeyB:1,KeyC:2,KeyD:3,KeyE:4,KeyF:5,KeyG:6,KeyH:7,KeyI:8,KeyJ:9,KeyK:10,KeyL:11,KeyM:12,KeyN:13,KeyO:14,KeyP:15,KeyQ:16,KeyR:17,KeyS:18,KeyT:19,KeyU:20,KeyV:21,KeyW:22,KeyX:23,KeyY:24,KeyZ:25,Digit1:26,Digit2:27,Digit3:28,Digit4:29,Digit5:30,Digit6:31,Digit7:32,Digit8:33,Digit9:34,Digit0:35,Minus:36,Equal:37,BracketLeft:38,BracketRight:39,Backslash:40,Semicolon:41,Quote:42,Backquote:43,Comma:44,Period:45,Slash:46}
 B.jc=new A.bT(B.IL,["a","b","c","d","e","f","g","h","i","j","k","l","m","n","o","p","q","r","s","t","u","v","w","x","y","z","1","2","3","4","5","6","7","8","9","0","-","=","[","]","\\",";","'","`",",",".","/"],t.li)
 B.IJ={"zh-Hant":0,"zh-TW":1,"zh-MO":2,"zh-HK":3,ja:4,ko:5,zh:6,"zh-Hans":7,"zh-CN":8}
 B.iT=s(["Noto Sans TC"],t.s)
 B.Fy=s(["Noto Sans HK","Noto Sans TC"],t.s)
-B.EF=s(["Noto Sans JP"],t.s)
+B.EG=s(["Noto Sans JP"],t.s)
 B.E7=s(["Noto Sans KR"],t.s)
 B.mz=s(["Noto Sans SC"],t.s)
-B.Gs=s(["Noto Sans SC","Noto Sans TC"],t.s)
-B.fs=new A.bT(B.IJ,[B.iT,B.iT,B.iT,B.Fy,B.EF,B.E7,B.mz,B.mz,B.Gs],t.VJ)
+B.Gr=s(["Noto Sans SC","Noto Sans TC"],t.s)
+B.fs=new A.bT(B.IJ,[B.iT,B.iT,B.iT,B.Fy,B.EG,B.E7,B.mz,B.mz,B.Gr],t.VJ)
 B.IF={Abort:0,Again:1,AltLeft:2,AltRight:3,ArrowDown:4,ArrowLeft:5,ArrowRight:6,ArrowUp:7,AudioVolumeDown:8,AudioVolumeMute:9,AudioVolumeUp:10,Backquote:11,Backslash:12,Backspace:13,BracketLeft:14,BracketRight:15,BrightnessDown:16,BrightnessUp:17,BrowserBack:18,BrowserFavorites:19,BrowserForward:20,BrowserHome:21,BrowserRefresh:22,BrowserSearch:23,BrowserStop:24,CapsLock:25,Comma:26,ContextMenu:27,ControlLeft:28,ControlRight:29,Convert:30,Copy:31,Cut:32,Delete:33,Digit0:34,Digit1:35,Digit2:36,Digit3:37,Digit4:38,Digit5:39,Digit6:40,Digit7:41,Digit8:42,Digit9:43,DisplayToggleIntExt:44,Eject:45,End:46,Enter:47,Equal:48,Escape:49,Esc:50,F1:51,F10:52,F11:53,F12:54,F13:55,F14:56,F15:57,F16:58,F17:59,F18:60,F19:61,F2:62,F20:63,F21:64,F22:65,F23:66,F24:67,F3:68,F4:69,F5:70,F6:71,F7:72,F8:73,F9:74,Find:75,Fn:76,FnLock:77,GameButton1:78,GameButton10:79,GameButton11:80,GameButton12:81,GameButton13:82,GameButton14:83,GameButton15:84,GameButton16:85,GameButton2:86,GameButton3:87,GameButton4:88,GameButton5:89,GameButton6:90,GameButton7:91,GameButton8:92,GameButton9:93,GameButtonA:94,GameButtonB:95,GameButtonC:96,GameButtonLeft1:97,GameButtonLeft2:98,GameButtonMode:99,GameButtonRight1:100,GameButtonRight2:101,GameButtonSelect:102,GameButtonStart:103,GameButtonThumbLeft:104,GameButtonThumbRight:105,GameButtonX:106,GameButtonY:107,GameButtonZ:108,Help:109,Home:110,Hyper:111,Insert:112,IntlBackslash:113,IntlRo:114,IntlYen:115,KanaMode:116,KeyA:117,KeyB:118,KeyC:119,KeyD:120,KeyE:121,KeyF:122,KeyG:123,KeyH:124,KeyI:125,KeyJ:126,KeyK:127,KeyL:128,KeyM:129,KeyN:130,KeyO:131,KeyP:132,KeyQ:133,KeyR:134,KeyS:135,KeyT:136,KeyU:137,KeyV:138,KeyW:139,KeyX:140,KeyY:141,KeyZ:142,KeyboardLayoutSelect:143,Lang1:144,Lang2:145,Lang3:146,Lang4:147,Lang5:148,LaunchApp1:149,LaunchApp2:150,LaunchAssistant:151,LaunchControlPanel:152,LaunchMail:153,LaunchScreenSaver:154,MailForward:155,MailReply:156,MailSend:157,MediaFastForward:158,MediaPause:159,MediaPlay:160,MediaPlayPause:161,MediaRecord:162,MediaRewind:163,MediaSelect:164,MediaStop:165,MediaTrackNext:166,MediaTrackPrevious:167,MetaLeft:168,MetaRight:169,MicrophoneMuteToggle:170,Minus:171,NonConvert:172,NumLock:173,Numpad0:174,Numpad1:175,Numpad2:176,Numpad3:177,Numpad4:178,Numpad5:179,Numpad6:180,Numpad7:181,Numpad8:182,Numpad9:183,NumpadAdd:184,NumpadBackspace:185,NumpadClear:186,NumpadClearEntry:187,NumpadComma:188,NumpadDecimal:189,NumpadDivide:190,NumpadEnter:191,NumpadEqual:192,NumpadMemoryAdd:193,NumpadMemoryClear:194,NumpadMemoryRecall:195,NumpadMemoryStore:196,NumpadMemorySubtract:197,NumpadMultiply:198,NumpadParenLeft:199,NumpadParenRight:200,NumpadSubtract:201,Open:202,PageDown:203,PageUp:204,Paste:205,Pause:206,Period:207,Power:208,PrintScreen:209,PrivacyScreenToggle:210,Props:211,Quote:212,Resume:213,ScrollLock:214,Select:215,SelectTask:216,Semicolon:217,ShiftLeft:218,ShiftRight:219,ShowAllWindows:220,Slash:221,Sleep:222,Space:223,Super:224,Suspend:225,Tab:226,Turbo:227,Undo:228,WakeUp:229,ZoomToggle:230}
 B.vB=new A.m(458907)
 B.vh=new A.m(458873)
@@ -81488,9 +81488,9 @@ B.Mb=new A.ro(null)
 B.B6=new A.B(0.23529411764705882,0,0,0,B.h)
 B.IV=new A.j(0,4)
 B.za=new A.dm(0.5,B.d6,B.B6,B.IV,10)
-B.FI=s([B.za],t.sq)
+B.FH=s([B.za],t.sq)
 B.KZ=new A.iO(B.kB,B.q)
-B.Mc=new A.hX(null,null,null,B.FI,B.KZ)
+B.Mc=new A.hX(null,null,null,B.FH,B.KZ)
 B.Md=new A.a4(B.dI,!1,!0,!1,!1,B.m)
 B.x8=new A.a4(B.iY,!1,!1,!1,!0,B.m)
 B.Me=new A.a4(B.mF,!0,!1,!1,!1,B.m)
@@ -81905,21 +81905,21 @@ B.Rw=new A.dp("Developing the future of AI interfaces",null,B.OF,null,null,null)
 B.Rx=new A.dp("Get it on Google Play",null,null,null,null,null)
 B.xX=new A.r(!0,B.k,null,null,null,null,36,B.cx,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
 B.Ry=new A.dp("Privacy Policy",null,B.xX,null,null,null)
-B.xV=new A.r(!0,B.D,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-B.Rz=new A.dp("Dopa Privacy Policy",null,B.xV,null,null,null)
-B.RA=new A.dp("\u2022  ",null,B.bP,null,null,null)
-B.RB=new A.dp("Saber m\xe1s",null,null,null,null,null)
 B.CX=new A.GS(1,"italic")
 B.xW=new A.r(!0,B.fu,null,null,null,null,null,null,B.CX,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-B.RC=new A.dp("Last Updated: February 20, 2026",null,B.xW,null,null,null)
+B.Rz=new A.dp("Effective date: November 29, 2026  \xb7  Last updated: December 4, 2026",null,B.xW,null,null,null)
+B.xV=new A.r(!0,B.D,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
+B.RA=new A.dp("Dopa Privacy Policy",null,B.xV,null,null,null)
+B.RB=new A.dp("\u2022  ",null,B.bP,null,null,null)
+B.RC=new A.dp("Saber m\xe1s",null,null,null,null,null)
+B.RD=new A.dp("Last Updated: February 20, 2026",null,B.xW,null,null,null)
 B.P4=new A.r(!0,B.lo,null,null,null,null,12,null,null,4,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-B.RD=new A.dp("SCREENSHOTS",null,B.P4,null,null,null)
+B.RE=new A.dp("SCREENSHOTS",null,B.P4,null,null,null)
 B.QE=new A.r(!0,null,null,null,null,null,30,B.f8,null,3,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-B.RE=new A.dp("PROYECTOS",null,B.QE,null,null,null)
-B.RF=new A.dp("Dopa Privacy Policy",null,B.xX,null,null,null)
+B.RF=new A.dp("PROYECTOS",null,B.QE,null,null,null)
+B.RG=new A.dp("Dopa Privacy Policy",null,B.xX,null,null,null)
 B.Of=new A.r(!0,B.hU,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-B.RG=new A.dp("\xa9 2026 Dokya - Built with Flutter Web",null,B.Of,null,null,null)
-B.RH=new A.dp("Effective date: November 29, 2026  \xb7  Last updated: November 29, 2026",null,B.xW,null,null,null)
+B.RH=new A.dp("\xa9 2026 Dokya - Built with Flutter Web",null,B.Of,null,null,null)
 B.RI=new A.dp("Privacy Policy",null,B.xV,null,null,null)
 B.QC=new A.r(!0,null,null,null,null,null,60,B.f8,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
 B.RJ=new A.dp("DOKYA",null,B.QC,null,null,null)
